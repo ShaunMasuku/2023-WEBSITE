@@ -1,0 +1,150 @@
+.align-center {
+    align-items: center !important;
+}
+
+body {
+    background-image: -webkit-linear-gradient(330deg, #b74f00 0%, #d65804 100%);
+    background-image: -o-linear-gradient(330deg, #b74f00 0%, #d65804 100%);
+    background-image: linear-gradient(135deg, #b74f00 0%, #d65804 100%);
+    color: white;
+}
+
+.content {
+    padding: 140px 0px;
+}
+
+.box {
+    padding: 40px 40px;
+    background: #001d46;
+    -webkit-box-shadow: 0 15px 30px 0 #00000033;
+    box-shadow: 0 15px 30px 0 #00000033;
+}
+
+.box .heading {
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+}
+
+.labelAndInput {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.labelAndInput label {
+    color: #fff;
+}
+
+.labelAndInput input,
+.labelAndInput textarea {
+    height: 40px;
+    border-radius: 4px;
+    padding: 2px 10px;
+    background-color: #ffffff2d;
+    border: none;
+    box-shadow: 1px 1px 10px 1px #00000098;
+    color: white;
+}
+
+.labelAndInput textarea {
+    height: 180px;
+}
+
+.labelAndInput input:active,
+.labelAndInput textarea:active,
+.labelAndInput input:focus,
+.labelAndInput textarea:focus {
+    outline: none;
+    background-color: #ffffff57;
+    border: 1px solid #ffffff64;
+}
+
+.submitButton {
+    background-color: #00347d;
+    border: none;
+    width: 160px;
+    height: 50px;
+    color: white;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.submitButton:hover {
+    background-color: #0149ae;
+    transform: scale(1.03);
+}
+
+.innerRow{
+    margin-top: 40px;
+}
+
+.contactIcons {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.contactIcons a {
+    color: white;
+    width: 100%;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.contactIcons a i {
+    margin-right: 15px;
+    width: 50px;
+    height: 50px;
+    background-color: #747474;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.contactIcons a:hover i,
+.contactIcons a i:hover {
+    background-color: #00347d;
+}
+
+.contactIcons a:hover i::before,
+.contactIcons a i:hover::before {
+    position: absolute;
+    z-index: 1;
+    border: 2px solid #ffffff3c;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.ourLocation p{
+    margin: 0;
+}
+
+/* MOBILE */
+
+@media(max-width:767px) {
+    .box {
+        margin-top: 50px;
+    }
+}
+
+
+@media(max-width:576px) {
+    .content {
+        padding: 140px 12px;
+        text-align: center;
+    }
+
+    .labelAndInput label,
+    .submitButton {
+        text-align: left;
+    }
+}

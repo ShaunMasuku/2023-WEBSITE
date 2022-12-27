@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News And Events</title>
+    <link rel="icon" href="assets/images/LOGO.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="css/news.css">
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <!-- Footer CSS -->
+    <link rel="stylesheet" href="css/footer.css">
+
+    <!--FONT AWESOME FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+</head>
+
+<body onload="showNavBar('News')">
+    <!-- ***** Navbar***** -->
+    <nav class="navbar navOnScroll">
+
+    </nav>
+
+    <br><br><br><br><br>
+
+    <h1 class="mainHeading">GET OUR LATEST NEWS AND EVENTS HERE</h1>
+
+    <!-- NEWS AND EVENTS SESSION -->
+    <section class="container newsSection" id="section_4">
+        <div class="row">
+
+            <div class="col-lg-12 col-12">
+                <!--THIS NAVBAR WILL SHOW THE TWO BUTTONS FOR TOGGLING BETWEEN THE
+                         NEWS AND THE UPCOMING EVENTS-->
+                <nav class="nav nav-tabs" id="nav-tab" role="tablist">
+                    <button class="nav-link active" id="nav-DayOne-tab" data-bs-toggle="tab"
+                        data-bs-target="#nav-DayOne" type="button" role="tab" aria-controls="nav-DayOne"
+                        aria-selected="true">
+                        <h3>
+                            <span>Upcoming Events</span>
+                            <small>Get to see what LTI Tech Group is up to</small>
+                        </h3>
+                    </button>
+
+                    <button class="nav-link" id="nav-DayTwo-tab" data-bs-toggle="tab" data-bs-target="#nav-DayTwo"
+                        type="button" role="tab" aria-controls="nav-DayTwo" aria-selected="false">
+                        <h3>
+                            <span>News and Updates</span>
+                            <small>Get the latest news and updates from us</small>
+                        </h3>
+                    </button>
+                </nav>
+
+                <!--THIS IS THE PARENT CONTAINER FOR BOTH 'UPCOMING EVENTS' AND 'NEWS AND UPDATES'-->
+                <div class="tab-content mt-5" id="nav-tabContent">
+
+                    <!--THIS IS WHERE THE POSTS FOR 'UPCOMING EVENTS' GO-->
+                    <div class="tab-pane fade show active" id="nav-DayOne">
+
+                        <!--EACH ROW HERE REPRESENTS A NEW 'UPCOMING EVENTS' POST-->
+                        <div class="row border-bottom pb-5 mb-5 newPost">
+                            <!--THIS COL-LG-4 SHOWS THE POST IMAGE-->
+                            <div class="col-lg-4 col-12">
+                                <img src="assets/images/image1.png" class="schedule-image img-fluid" alt="">
+                            </div>
+                            <!--THIS COL-LG-8 SHOWS THE WRITING NEXT TO THE POST IMAGE-->
+                            <div class="col-lg-8 col-12 mt-3 mt-lg-0">
+                                <h4>Some Dummy Heading</h4>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem ipsam
+                                    maiores perspiciatis ipsa possimus aut asperiores odit ea! Nostrum sint
+                                    alias similique minima dicta dignissimos repellat saepe nobis, earum
+                                    necessitatibus.</p>
+                                <div>
+                                    <span>
+                                        <!-- clock icon here -->
+                                        14:00, 23/10/2022
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!--EACH ROW HERE REPRESENTS A NEW 'UPCOMING EVENTS' POST-->
+                        <div class="row border-bottom pb-5 mb-5 newPost">
+                            <!--THIS COL-LG-4 SHOWS THE POST IMAGE-->
+                            <div class="col-lg-4 col-12">
+                                <img src="assets/images/image1.png" class="schedule-image img-fluid" alt="">
+                            </div>
+                            <!--THIS COL-LG-8 SHOWS THE WRITING NEXT TO THE POST IMAGE-->
+                            <div class="col-lg-8 col-12 mt-3 mt-lg-0">
+                                <h4>Some Dummy Heading</h4>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem ipsam
+                                    maiores perspiciatis ipsa possimus aut asperiores odit ea! Nostrum sint
+                                    alias similique minima dicta dignissimos repellat saepe nobis, earum
+                                    necessitatibus.</p>
+                                <div>
+                                    <span>
+                                        <!-- clock icon here -->
+                                        14:00, 23/10/2022
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!--ABOVE IS THE 'UPCOMING EVENTS' BELOW IS THE 'NEWS AND UPDATES'-->
+                    <!--ABOVE IS THE 'UPCOMING EVENTS' BELOW IS THE 'NEWS AND UPDATES'-->
+                    <!--ABOVE IS THE 'UPCOMING EVENTS' BELOW IS THE 'NEWS AND UPDATES'-->
+
+                    <!--THIS IS WHERE THE POSTS FOR 'NEWS AND UPDATES' GO-->
+                    <div class="tab-pane fade" id="nav-DayTwo">
+
+                        <!--EACH ROW HERE REPRESENTS A NEW 'NEWS AND UPDATES' POST-->
+                        <div class="row border-bottom pb-5 mb-5 newPost">
+                            <!--THIS COL-LG-4 SHOWS THE POST IMAGE-->
+                            <div class="col-lg-4 col-12">
+                                <img src="assets/images/image2.png" class="schedule-image img-fluid" alt="">
+                            </div>
+                            <!--THIS COL-LG-8 SHOWS THE WRITING NEXT TO THE POST IMAGE-->
+                            <div class="col-lg-8 col-12 mt-3 mt-lg-0">
+                                <h4>Some Dummy Heading</h4>
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem ipsam
+                                    maiores perspiciatis ipsa possimus aut asperiores odit ea! Nostrum sint
+                                    alias similique minima dicta dignissimos repellat saepe nobis, earum
+                                    necessitatibus.</p>
+                                <div>
+                                    <span>
+                                        <!-- clock icon here -->
+                                        14:00, 23/10/2022
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+    </footer>
+
+
+    <!-- Scripts -->
+    <script src="js/jquery/jquery.min.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAASTEC Admin</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!--MAIN PAGE CONTENT EXCLUDING SIDE NAVIGATION BAR-->
+    <secion class="wholeThing">
+        <div class="container-fluid">
+            <div class="row">
+                <!--NEW Image SECTION-->
+                <div class="col-md-4 col-sm-12 newImageSection">
+                    <div class="newTicketHeading">Add Image To Gallery</div>
+                    <form action="controllerUserData" class="newTicketSection" enctype="multipart/form-data"
+                        method="post">
+                        <div class="labelAndInput">
+                            <div class="container-fluid">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <label>Choose Image</label>
+                                        <input class="loginInput" accept="image/*" name="image" type="file"
+                                            id="userTicketSubject" required />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="submitButton" name="submit" type="submit">Add</button>
+                    </form>
+                </div>
+
+                <!--VIEW Image SECTION-->
+                <div class="col-md-8 col-sm-12">
+                    <!--main heading of the view Images section-->
+                    <div class="viewImagesHeading">View Images</div>
+                    <div class="viewImagesSection">
+                        <div class="ImageGroup">
+                            <div class="container-fluid">
+
+                                <div class="row">
+
+                                    <!--POSTED IMAGES-->
+                                    <div class="col-md-4">
+
+
+
+                                        <div class="postedImage">
+
+                                            <div class="imageToShow">
+                                                <img src="" alt="">
+                                            </div>
+                                            <div class="postedImageOption delete">DELETE Image</div>
+
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </secion>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+
+</body>
+
+</html>

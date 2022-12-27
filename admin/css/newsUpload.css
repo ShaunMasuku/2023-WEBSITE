@@ -1,0 +1,152 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0%;
+}
+
+body {
+    padding: 120px 20px 0px 20px;
+}
+
+.newTicketHeading,
+.viewNewslettersHeading {
+    font-size: 30px;
+    color: #ffffff;
+    background-color: #0000005f;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 1px 1px 3px 1px #000000d3;
+}
+
+.newTicketSection {
+    background-color: #00000024;
+    color: #ffffff;
+    padding: 30px;
+    font-size: larger;
+    text-align: left;
+}
+
+.error {
+    
+    color: red;
+    border: none;
+    padding: 12px 15px;
+    margin: 8px 0;
+    width: 100%;
+    font-size: 16px;
+}
+
+.success {
+    
+    color: #8BC34A;
+    border: none;
+    padding: 12px 15px;
+    margin: 8px 0;
+    width: 100%;
+    font-size: 16px;
+    outline: none;
+    height: 40px;
+}
+
+.editNewsletterSection.active .newTicketSection {
+    background-color: #2c2c2c8e;
+}
+
+.labelAndInput label {
+    display: block;
+    width: 100%;
+}
+
+.labelAndInput input {
+    display: block;
+    width: 100%;
+    background-color: #02203082;
+    color: #ffffff;
+    outline: none;
+    height: 40px;
+    border: none;
+}
+
+.labelAndInput textarea {
+    display: block;
+    width: 100%;
+    background-color: #02203082;
+    color: #ffffff;
+    outline: none;
+    border: none;
+    min-height: 200px;
+    margin: 20px auto;
+}
+
+.radioInputParent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.radioInput {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 50%;
+}
+
+.submitButton {
+    margin-top: 30px;
+    outline: none;
+    border: none;
+    padding: 15px;
+    background-color: #022030f1;
+    color: #ffffff;
+    width: 100%;
+}
+
+.editNewsletterSection {
+    display: none;
+}
+
+.editNewsletterSection.active {
+    display: block;
+}
+
+.newNewsletterSection.inactive {
+    display: none;
+}
+
+.viewNewslettersSection {
+    background-color: #42688d24;
+    color: #ffffff;
+    padding: 10px;
+    text-align: left;
+    height: 92%;
+}
+
+.postedNewsletter {
+    margin: 20px auto;
+    background-color: #02416b;
+    /* offset-x | offset-y | blur-radius | spread-radius | color */
+    box-shadow: 0 14px 8px #00000040, 0 10px 10px #00000038;
+    padding: 10px;
+    text-align: left;
+}
+
+.postedNewsletterOption:hover {
+    cursor: pointer;
+    color: #659dd5;
+}

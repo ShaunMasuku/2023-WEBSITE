@@ -1,0 +1,85 @@
+/* 
+---------------------------------------------
+Hero Section
+--------------------------------------------- 
+*/
+
+.heroSection {
+  position: relative;
+  overflow: hidden;
+}
+
+.heroSection::before {
+  position: absolute;
+  content: " ";
+  width: 100vw;
+  height: 100vh;
+  background-color: #00000048;
+  z-index: 1;
+}
+
+.heroVideo {
+  width: 100vw;
+  height: 100vh;
+}
+
+.heroVideo video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroSection h1 {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 40%;
+  transform: translateX(-50%);
+  color: white;
+  text-align: center;
+  font-size: 80px;
+  line-height: 80px;
+}
+
+.heroSection h1 .nowrap span {
+  display: inline-block;
+  color: #fff;
+  text-transform: uppercase;
+  animation: flip 10s infinite;
+  animation-delay: calc(0.4s * var(--i));
+}
+
+.nowrap {
+  display: inline-flex;
+  flex-wrap: nowrap;
+}
+
+@keyframes flip {
+
+  0%,
+  80% {
+    transform: rotateY(360deg)
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .heroSection h1 {
+    font-size: 60px;
+  }
+}
+
+@media(max-width:500px) {
+  .heroSection h1 {
+    top: 30%;
+    font-size: 50px;
+  }
+}
+
+@media(max-width:400px) {
+  .heroSection h1 {
+    font-size: 40px;
+    line-height: 70px;
+  }
+}

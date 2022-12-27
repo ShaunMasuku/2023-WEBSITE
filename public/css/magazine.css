@@ -1,0 +1,168 @@
+/* 
+---------------------------------------------
+Magazine Section
+--------------------------------------------- 
+*/
+
+body {
+    background-color: black;
+}
+
+.backgroundVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.backgroundVideo video {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.magazineSection {
+    margin: 140px auto;
+}
+
+.magazineSection .heading {
+    text-align: center;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.magazineContainer {
+    margin: 50px auto;
+}
+
+.yearTitle {
+    color: white;
+    text-shadow: 1px 1px 10px #0059ff;
+}
+
+.magazineYearGroup {
+    border: 2px solid #0059ff;
+    border-left: none;
+    border-right: none;
+    margin-bottom: 70px;
+}
+
+.magazine {
+    height: 500px;
+    padding: 0;
+    border: 0;
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0.5px 5px 30px 1px #012151;
+    display: block;
+    scroll-snap-type: mandatory;
+    scroll-snap-align: 10px;
+}
+
+.magazine img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.magazine.newRelease::before {
+    position: absolute;
+    content: "NEW RELEASE!";
+    width: 100%;
+    height: 15%;
+    bottom: 10%;
+    z-index: 1;
+    background-color: #427274;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.magazine .magazineInfo {
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: 90%;
+    background-color: #000f32f2;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    bottom: 0;
+    transform: translateY(100%);
+    transition: transform 0.5s ease-in-out;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.magazine.active .magazineInfo {
+    transform: translateY(0%);
+}
+
+.magazineInfo>* {
+    margin: 10px auto;
+}
+
+.magazineInfo .btn {
+    background-color: transparent;
+    cursor: pointer;
+    min-width: 250px;
+    min-height: 50px;
+    border: 1px solid white;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.magazineInfo .btn:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.07);
+}
+
+.magazineInfo .btn:active {
+    outline: none !important;
+    transform: scale(0.99);
+}
+
+.shareBtn.active .text,
+.shareBtn .shareIcons {
+    display: none;
+}
+
+.shareBtn.active .shareIcons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.shareBtn.active .shareIcons i {
+    color: white;
+    font-size: 20px;
+}
+
+.shareBtn.active .shareIcons i:hover {
+    transform: scale(1.2);
+}
+
+.shareBtn.active:hover .shareIcons i {
+    color: black;
+}
+
+/* MOBILE */

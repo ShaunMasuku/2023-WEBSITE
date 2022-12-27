@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAASTEC Admin</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!--MAIN PAGE CONTENT EXCLUDING SIDE NAVIGATION BAR-->
+    <secion class="wholeThing">
+        <div class="container-fluid">
+            <div class="row">
+                <!--NEW Admin SECTION-->
+                <div class="col-md-4 col-sm-12 newAdminSection">
+                    <div class="newTicketHeading">New Admin</div>
+                    <form class="newTicketSection">
+                        <div class="labelAndInput">
+                            <label>Name</label>
+                            <input type="text" name="Name" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Surname</label>
+                            <input type="text" name="Surname" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Identity Number</label>
+                            <input type="text" name="IdentityNumber" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Occupation</label>
+                            <input type="text" name="Occupation" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Email</label>
+                            <input type="text" name="Email" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Contact Number</label>
+                            <input type="text" name="ContactNumber" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Password</label>
+                            <input type="password" name="Password" id="userTicketDepartment" required />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Confirm password</label>
+                            <input type="password" name="RePassword" id="userTicketDepartment" />
+                        </div>
+                        <div class="labelAndInput">
+                            <label>Is master admin?</label>
+                            <select name="isMasterAdmin" id="userTicketDepartment">
+                                <option value="">Choose answer</option>
+                                <option>Yes</option>
+                                <option>No</option>
+                            </select>
+                        </div>
+
+                        <button class="submitButton" type="submit" name="Authorise">Authorise</button>
+                    </form>
+                </div>
+
+                <!--VIEW Admin SECTION-->
+                <div class="col-md-8 col-sm-12">
+                    <!--main heading of the view Admins section-->
+                    <div class="viewAdminsHeading">Authorised Admins</div>
+                    <div class="viewAdminsSection">
+                        <div class="adminGroup">
+                            <div class="container-fluid">
+                                <div class="row">
+
+                                    <!--POSTED AdminS-->
+                                    <form class="col-md-4">
+                                        <div class="postedAdmin">
+                                            <h5>Shaun Masuku</h5>
+                                            <div class="postedAdminOption">Email Address: shaunmasuku1@gmail.com</div>
+                                            <div class="postedAdminOption">Contact Number: 0815809701</div>
+                                            <div class="postedAdminOption delete">DELETE Admin</div>
+                                        </div>
+                                    </form>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </secion>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>
