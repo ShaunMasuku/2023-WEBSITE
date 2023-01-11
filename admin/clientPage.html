@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAASTEC Admin</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/clientPage.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!--MAIN PAGE CONTENT EXCLUDING SIDE NAVIGATION BAR-->
+    <secion class="wholeThing">
+        <div class="container-fluid">
+            <div class="row">
+
+                <!--CLIENT SECTION-->
+                <div class="col-sm-12">
+                    <!--main heading of the view Admins section-->
+                    <div class="viewClientHeading">#000001</div>
+
+                    <div class="container">
+                        <div class="row">
+
+                            <!--Client Basic Details-->
+                            <div class="col-12 clientDetails">
+                                <h3>General Details</h3>
+                                <div class="detail">Business: Umnotho Waste</div>
+                                <div class="detail">Name: Anelisa Mdingi</div>
+                                <!-- SEPARATE PACKAGES BY COMMA -->
+                                <div class="detail">Amount Due: R50</div>
+                                <div class="detail">Next Payment Date: 31 January 2022</div>
+                                <div class="detail">Email Address: shaunmasuku1@gmail.com</div>
+                                <div class="detail">Contact Number: 0815809701</div>
+
+                                <div class="buttonGroup">
+                                    <div class="customButton">EMAIL Client</div>
+                                    <div class="customButton">DELETE Client</div>
+                                </div>
+                            </div>
+
+                            <!--Client Purchases Details-->
+                            <div class="col-12 clientDetails">
+                                <h3>Purchases</h3>
+
+                                <div class="purchase">
+                                    <div class="date">13 December 2022</div>
+                                    <div class="time">13:45</div>
+                                    <div class="package">Website Development - BRONZE</div>
+                                    <div class="package">Business Registration - PREMUIM</div>
+                                    <div class="package">SSL Certificate</div>
+                                    <br>
+                                    <div class="total">R<span class="amount">2500</span></div>
+                                </div>
+
+                                <div class="purchase">
+                                    <div class="date">13 December 2022</div>
+                                    <div class="time">13:45</div>
+                                    <div class="package">Website Development - BRONZE</div>
+                                    <div class="package">Business Registration - PREMUIM</div>
+                                    <div class="package">SSL Certificate</div>
+                                    <br>
+                                    <div class="total">R<span class="amount">2500</span></div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </secion>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/clientPage.js"></script>
+
+</body>
+
+</html>

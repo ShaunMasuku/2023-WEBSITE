@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAASTEC Admin</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!-- THE WHOLE PORTAL SECTION -->
+    <section class="portalSection">
+
+        <!-- HEADING (TO USE PHP FOR USERNAME) -->
+        <h1 class="mainHeading">Welcome, Anelisa Mdingi</h1>
+
+        <!-- CONTAINER FOR THE PORTAL COLUMN OPTIONS -->
+        <div class="container">
+
+            <!-- THIS ROW SHOWS THE THREE OPTION BOXES -->
+            <div class="row">
+                <!-- ORDER NEW SERVICE OPTION -->
+                <div class="col-sm-12 col-md-4">
+                    <a href="newService.html">
+                        <div class="portalOption">
+                            <i class="fa-solid fa-server"></i>
+                            <div class="info">
+                                <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                                <div class="big">0</div>
+                                <small class="small">SERVICES</small>
+                            </div>
+                            <div class="sentence">Order New Services</div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- LAUNCH A NEW TICKET OPTION -->
+                <div class="col-sm-12 col-md-4">
+                    <div class="portalOption">
+                        <i class="fa-solid fa-comments"></i>
+                        <div class="info">
+                            <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                            <div class="big">0</div>
+                            <small class="small">TICKETS</small>
+                        </div>
+                        <div class="sentence">Launch A New Ticket</div>
+                    </div>
+                </div>
+
+                <!-- PAY YOUR INVOICES OPTION -->
+                <div class="col-sm-12 col-md-4">
+                    <div class="portalOption">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <div class="info">
+                            <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                            <div class="unpaidInvoices big">0</div>
+                            <small class="small">INVOICES</small>
+                        </div>
+                        <!-- THIS SENTENCE WILL CHANGE ACCORDING TO WHETHER INVOICES HAVE BEEN PAID -->
+                        <div class="invoice sentence">
+                            <div class="paidMessage">Your Invoices Are All Paid</div>
+                            <div class="unpaidMessage">Unpaid Invoices</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <br><br><br>
+
+            <!-- THIS ROW SHOWS YOUR ACTIVE SERVICES, YOU PAST TICKETS, AS WELL AS AN AREA TO REQUEST EMAILS -->
+            <div class="row">
+
+                <!-- YOUR ACTIVE SERVICES, REQUEST A NEW EMAIL-->
+                <div class="col-sm-12 col-md-5">
+                    <div class="servicesAndEmail">
+
+                        <!-- Your Active Services Box-->
+                        <div class="activeServices">
+                            <div class="boxHeading">
+                                <div class="left"><i class="fa-solid fa-cube"></i> Your Active Services</div>
+                                <div class="right">
+                                    <a href="newService.html"><i class="fa-solid fa-plus"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- This 'scroll' container is display the vertical scroll -->
+                            <div class="scroll">
+
+                                <!-- ADD SERVICE HERE WITH PHP -->
+                                <div class="service">
+                                    <div class="type">Web Hosting 1</div>
+                                    <div class="date">22 December 2022</div>
+                                    <small class="status active">Active</small>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Request A New Business Email Box -->
+                        <form class="requestEmail">
+                            <label>Create Business Email</label>
+
+                            <div class="emailGroup">
+                                <input type="email" id="businessEmailToAdd" placeholder="Create business email">
+
+                                <!-- FOR SHOWING THE LIST OF AVAILABLE DOMAINS WITH PHP -->
+                                <select class="domainAssist">
+                                    <option>domain</option>
+                                    <option> @umnothowaste.co.za</option>
+                                    <option> @khesawaste.co.za</option>
+                                </select>
+
+                            </div>
+
+                            <div class="emailGroup">
+                                <input type="password" id="emailPassword" placeholder="Password">
+                                <input type="password" id="emailPassword" placeholder="Confirm Password">
+                            </div>
+
+                            <div class="buttonGroup">
+                                <button id="addEmail">Create Email</button>
+                                <button id="removeEmail">Remove Email</button>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+
+                <!-- RECENT SUPPORT TICKETS -->
+                <div class="col-sm-12 col-md-7">
+                    <div class="recentTickets">
+                        <div class="boxHeading">
+                            <div class="left"><i class="fa-solid fa-comments"></i>Recent Support Tickets</div>
+                            <div class="right">
+                                <a href="supportTicket.html"><i class="fa-solid fa-plus"></i></a>
+                            </div>
+                        </div>
+
+                        <!-- This 'scroll' container is display the vertical scroll -->
+                        <div class="scroll">
+
+                            <!-- ADD TICKET HERE WITH PHP -->
+                            <div class="ticket">
+                                <div class="type">
+                                    <span class="ticketID"><b>#221220221</b></span>
+                                    - Problem with the button on the gallery page
+                                </div>
+                                <div class="date">22 December 2022</div>
+                                <small class="status notActive">Closed</small>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/portal.js"></script>
+
+</body>
+
+</html>

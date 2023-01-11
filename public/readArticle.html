@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Purchase</title>
+    <link rel="icon" href="assets/images/LOGO.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="css/readArticle.css">
+    <!-- Navbar CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <!-- Footer CSS -->
+    <link rel="stylesheet" href="css/footer.css">
+
+    <!--FONT AWESOME FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body onload="showNavBar('Read Article')">
+
+    <!-- ***** Navbar***** -->
+    <nav class="navbar navOnScroll">
+
+    </nav>
+
+    <!-- THIS IS THE ARTICLE THAT WILL BE LOADED HERE DYNAMICALLY FOR THE DATABASE -->
+    <!-----MagazineImages----->
+    <div class="articleContainer">
+        <div class="articlePage"><img src="1.png"></div>
+        <div class="articlePage"><img src="2.png"></div>
+        <div class="articlePage"><img src="3.png"></div>
+    </div>
+
+    <!-- MAGAZINE BUTTONS ON TOP -->
+    <div class="magazineInfo">
+        <!-- SAVE MAGAZINE BUTTON -->
+        <button class="btn" onclick="saveMagazine()">SAVE MAGAZINE</button>
+        <!-- SHARE MAGAZINE BUTTON -->
+        <button class="btn shareBtn">
+            <span class="text">SHARE MAGAZINE</span>
+            <span class="shareIcons">
+                <a href="#"><i class="fa fa-whatsapp"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+            </span>
+        </button>
+        <!-- LIKE MAGAZINE BUTTON -->
+        <button class="btn">LIKE MAGAZINE</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/jquery/jquery.min.js"></script>
+    <script src="js/readArticle.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+    <script src="css/bootstrap/js/bootstrap.min.js"></script>
+
+    <!--JAVASCRIPT FOR DOWNLOADING THE ARTICLE-->
+    <script>
+        function saveMagazine() {
+            var printWindow = window.open("assets/test.pdf");
+        }
+    </script>
+
+</body>
+
+</html>

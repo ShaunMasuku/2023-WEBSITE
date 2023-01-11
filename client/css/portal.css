@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    user-select: none;
+}
+
+*:active,
+*:focus {
+    outline: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.portalSection .mainHeading {
+    text-align: center;
+    color: white;
+    margin: 70px auto 40px auto;
+}
+
+.portalOption {
+    background-color: white;
+    color: #012a4e;
+    width: 80%;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 1px 1px 10px 1px #000000c7;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+@media(max-width:767px) {
+    .portalOption {
+        margin: 20px auto;
+    }
+}
+
+.portalOption:hover {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+.portalOption i {
+    position: absolute;
+    font-size: 120px;
+    color: #e9e9e9;
+    right: -18px;
+    top: -50px;
+    transform: rotate(-25deg);
+}
+
+.portalOption .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.info .big {
+    font-size: 60px;
+}
+
+.info .small {
+    font-size: 16px;
+    font-weight: bold;
+    color: #012a4e8b;
+}
+
+.portalOption .sentence {
+    background-color: #012a4e;
+    width: 100%;
+    color: white;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.invoice.sentence {
+    display: block;
+    width: 100%;
+}
+
+.paidMessage,
+.unpaidMessage {
+    display: none;
+}
+
+.paidMessage {
+    background-color: green;
+    white-space: normal;
+}
+
+.unpaidMessage {
+    background-color: red;
+}
+
+.invoice.sentence.paid .paidMessage,
+.invoice.sentence.unpaid .unpaidMessage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+/* ROW UNDER THE PORTAL OPTIONS */
+
+.servicesAndEmail {
+    display: flex;
+    flex-direction: column;
+}
+
+.activeServices,
+.recentTickets {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px 1px #0000006a;
+    display: flex;
+    flex-direction: column;
+}
+
+.boxHeading {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    font-weight: bold;
+    border-bottom: 1px solid #6262625d;
+}
+
+.boxHeading .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.boxHeading .left i {
+    color: #545454;
+}
+
+.boxHeading .right i {
+    color: #012a4e;
+}
+
+.activeServices .service,
+.recentTickets .ticket {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 30px;
+    position: relative;
+    border-bottom: 1px solid #2727273a;
+}
+
+.activeServices .service:hover,
+.recentTickets .ticket:hover {
+    background-color: #ededed;
+    cursor: pointer;
+}
+
+.recentTickets .scroll {
+    max-height: 300px;
+    overflow-y: scroll;
+}
+
+.activeServices .scroll {
+    max-height: 70px;
+    overflow-y: scroll;
+}
+
+.type {
+    color: #272727;
+}
+
+.date {
+    font-size: 14px;
+}
+
+/* STATUSES AT THE CORNER*/
+
+.status {
+    position: absolute;
+    right: 20px;
+    font-size: 11px;
+    color: white;
+    padding: 1px 5px;
+    border-radius: 5px;
+}
+
+.status.active {
+    background-color: #009b00;
+}
+
+.status.notActive {
+    background-color: grey;
+}
+
+/* BOX FOR REQUESTING A NEW BUSINESS EMAIL */
+
+.requestEmail {
+    background-color: #d7dee1;
+    margin-top: 30px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px 1px #0000006a;
+}
+
+.requestEmail label {
+    font-size: 22px;
+}
+
+
+.emailGroup {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 2px;
+    margin: 20px auto;
+}
+
+.emailGroup input,
+input[type="password"] {
+    border: 1px solid #545454;
+    border-radius: 2px;
+    height: 27px;
+    width: 50%;
+    padding: 10px 5px;
+}
+
+.emailGroup input::placeholder {
+    color: #a1a1a1;
+    padding: 10px;
+}
+
+.emailGroup select {
+    width: 45%;
+    background-color: #545454;
+    color: white;
+    height: 27px;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.buttonGroup button {
+    width: 180px;
+    height: 40px;
+    color: white;
+}
+
+.buttonGroup button:first-child {
+    background-color: #001e39;
+}
+
+.buttonGroup button:last-child {
+    background-color: #424242;
+}
+
+.buttonGroup button:first-child:hover {
+    background-color: black;
+}
+
+.buttonGroup button:last-child:hover {
+    background-color: #232323;
+}
+
+/* FOOTER */
+.portalFooter {
+    width: 100%;
+    height: 90px;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    box-shadow: -1px 1px 5px 1px grey;
+}

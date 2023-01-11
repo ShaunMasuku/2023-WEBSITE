@@ -46,11 +46,11 @@ html {
 }
 
 .pricingSection .plan {
-    background-image: url(/assets/images/reserve.jpg);
+    background-image: url(/public/assets/images/reserve.jpg);
 }
 
 .pricingSection .plan.premium {
-    background-image: url(/assets/images/premium1.jpg);
+    background-image: url(/public/assets/images/premium1.jpg);
 }
 
 /* --------------- */

@@ -130,3 +130,18 @@ body {
     cursor: pointer;
     color: #659dd5;
 }
+
+.magazinePages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    row-gap: 0px;
+}
+
+.magazinePages .labelAndInput {
+    width: 40%;
+}
+
+.submitButton.addPage {
+    width: 230px;
+}

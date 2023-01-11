@@ -68,16 +68,25 @@
                         <!--TITLE IMAGE-->
                         <div class="labelAndInput">
                             <label>Title Image</label>
-                            <input type="file" name="newsLetterImages" />
+                            <input type="file" />
                         </div>
 
-                        <!--MAGAZINE CONTENT-->
+                        <!--MAGAZINE PDF FOR DOWNLOADING AND SENDING-->
                         <div class="labelAndInput">
-                            <label>Magazine Content</label>
-                            <input type="file" name="newsLetterImages" />
+                            <label>Magazine PDF</label>
+                            <input type="file" />
                         </div>
 
-                        <button class="submitButton" name="newsLetterUpload" type="submit">Publish</button>
+                        <div class="labelAndInput">
+                            <label>Article Pages</label>
+                        </div>
+
+                        <!--MAGAZINE WEBSITE PAGES-->
+                        <div class="magazinePages">
+
+                        </div>
+                        <button class="submitButton addPage">Add Page</button>
+                        <button class="submitButton" name="magazineUpload" type="submit">Publish</button>
 
                         <input type="button" value="Re-Publish" class="submitButton">
                     </form>
@@ -117,6 +126,7 @@
 
     <!--for the side nav movement-->
     <script src="js/sideNav.js"></script>
+    <script src="js/magazineUploads.js"></script>
 
 </body>
 

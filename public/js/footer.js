@@ -42,6 +42,7 @@ function showFooter() {
           <ul class="footer-links">
             <li><a href="index.html">Homepage</a></li>
             <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
             <li><a href="news.html">News and Events</a></li>
             <li><a href="disclaimer.html">Disclaimer</a></li>
             <li><a href="blogs.html">Tech Blogs</a></li>

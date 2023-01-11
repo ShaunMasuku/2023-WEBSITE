@@ -1,0 +1,72 @@
+.articleContainer {
+    margin-top: 80px;
+    overflow-x: hidden;
+}
+
+.articlePage img {
+    width: 100vw;
+    height: auto;
+}
+
+/*------- BUTTONS ABOVE ARTICLE-------*/
+/*------- BUTTONS ABOVE ARTICLE-------*/
+
+.magazineInfo {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    transition: transform 0.5s ease-in-out;
+    color: white;
+    text-align: center;
+    background-color: #ffffff95;
+    padding: 100px 10px 10px 10px;
+}
+
+.magazineInfo .btn {
+    cursor: pointer;
+    width: 200px;
+    height: 50px;
+    color: white;
+    background-color: #000f32;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    box-shadow: 1px 1px 5px 1px #00000064;
+}
+
+.magazineInfo .btn:hover {
+    background-color: #d65804;
+    color: white;
+    transform: scale(1.05);
+}
+
+.magazineInfo .btn:active {
+    outline: none !important;
+    transform: scale(0.99);
+}
+
+.shareBtn.active .text,
+.shareBtn .shareIcons {
+    display: none;
+}
+
+.shareBtn.active .shareIcons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.shareBtn.active .shareIcons i {
+    color: white;
+    font-size: 20px;
+}
+
+.shareBtn.active .shareIcons i:hover {
+    transform: scale(1.2);
+}
+
+.shareBtn.active:hover .shareIcons i {
+    color: black;
+}

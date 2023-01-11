@@ -42,29 +42,29 @@
 }
 
 .pricingSection .plan.bronze {
-    background-image: url(/assets/images/bronze1.jpg);
+    background-image: url(/public/assets/images/bronze1.jpg);
 
 }
 
 .pricingSection .plan.silver {
-    background-image: url(/assets/images/silver1.jpg);
+    background-image: url(/public/assets/images/silver1.jpg);
 }
 
 .pricingSection .plan.gold {
-    background-image: url(/assets/images/gold1.jpg);
+    background-image: url(/public/assets/images/gold1.jpg);
 }
 
 .pricingSection .plan.premium {
-    background-image: url(/assets/images/premium1.jpg);
+    background-image: url(/public/assets/images/premium1.jpg);
 }
 
 .pricingSection .plan.ecommerce {
-    background-image: url(/assets/images/ecommerce1.jpg);
+    background-image: url(/public/assets/images/ecommerce1.jpg);
 }
 
 
 .pricingSection .plan.custom {
-    background-image: url(/assets/images/custom1.jpg);
+    background-image: url(/public/assets/images/custom1.jpg);
 }
 
 

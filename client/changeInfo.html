@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAASTEC Admin</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/changeInfo.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!--MAIN PAGE CONTENT WITH SIDE NAVIGATION BAR-->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-4 passwordChangeBox">
+                <form>
+                    <div class="labelAndInput">
+                        <label>Current Password</label>
+                        <input type="password" id="userPassword" name="Currentpassword" />
+                    </div>
+                    <div class="labelAndInput">
+                        <label>New Password</label>
+                        <input class="loginInput" type="password" name="password" id="newPassword" />
+                    </div>
+                    <div class="labelAndInput">
+                        <label>Re-enter Password</label>
+                        <input class="loginInput" type="password" id="newPassword2" name="cpassword" />
+                    </div>
+
+                    <button name="changePasswordInside" class="passwordChangeButton" type="submit">Change
+                        Password</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/changeInfo.js"></script>
+
+</body>
+
+</html>
