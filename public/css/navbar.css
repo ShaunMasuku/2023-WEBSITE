@@ -84,7 +84,8 @@ Navigation Bar (HERO)
     margin-right: 30px;
 }
 
-.navbar ul li a {
+.navbar ul li a,
+.navbar ul li {
     text-decoration: none;
     color: white;
     font-size: 20px;
@@ -93,7 +94,10 @@ Navigation Bar (HERO)
 
 .navbar ul li a.active,
 .navbar ul li a:active,
-.navbar ul li a:hover {
+.navbar ul li a:hover,
+.navbar ul li.active,
+.navbar ul li:active,
+.navbar ul li:hover {
     color: #00397e;
     font-weight: 600;
 }
@@ -113,7 +117,6 @@ Navigation Bar (HERO)
 @media(max-width:767px) {
     .navbar {
         flex-direction: column;
-
     }
 
     .navbar ul {
@@ -145,7 +148,8 @@ Navigation Bar (HERO)
         left: 5%;
     }
 
-    .navbar ul li a {
+    .navbar ul li a,
+    .navbar ul li {
         color: black;
     }
 }
@@ -405,5 +409,43 @@ Navigation Bar (HERO)
 
     100% {
         transform: scale(1);
+    }
+}
+
+/* THE SUB MENUS ON THE NAVBAR */
+/* THE SUB MENUS ON THE NAVBAR */
+.mainUL {
+    position: relative;
+}
+
+.navSubMenu {
+    display: none !important;
+}
+
+.navSubMenu.active {
+    display: flex !important;
+    flex-direction: column;
+    background-color: #fff;
+    margin: 0 !important;
+    padding: 10px 20px;
+    position: absolute;
+    top: 60px;
+    box-shadow: 0px 5px 10px 1px black;
+}
+
+.navSubMenu.magazineMenu {
+    right: 0;
+}
+
+.navSubMenu li a {
+    color: #000000 !important;
+}
+
+/* THE SUB MENUS ON THE NAVBAR (MOBILE) */
+
+@media(max-width:767px) {
+    .navSubMenu.active {
+        position: static;
+        box-shadow: 0px 1px 5px 0px black;
     }
 }

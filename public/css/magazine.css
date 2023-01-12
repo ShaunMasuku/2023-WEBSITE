@@ -165,4 +165,142 @@ body {
     color: black;
 }
 
-/* MOBILE */
+/* POPUP ON PAGE LOAD */
+/* POPUP ON PAGE LOAD */
+
+.subscription.wrapper.active {
+    height: 100vh;
+    width: 100vw;
+    color: #000;
+    font-family: 'Muli', sans-serif;
+    font-size: 1rem;
+    background-color: #001526d9;
+    display: -ms-grid;
+    display: grid;
+    place-items: center;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+}
+
+.subscription.wrapper {
+    display: none;
+}
+
+.subscription .container {
+    background-color: #fff;
+    padding: 1em;
+    border-radius: 1em;
+    max-width: 768px;
+    display: -ms-grid;
+    display: grid;
+    place-items: center;
+    box-shadow: 0px 17px 34px -20px #f55951;
+    position: relative;
+}
+
+.subscription .title {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.subscription .text {
+    font-size: 1rem;
+    margin-bottom: 0.8em;
+}
+
+.subscription .container {
+    max-width: 400px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.subscription .img {
+    width: 100%;
+    height: auto;
+    border-radius: 1em 1em 0 0;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+}
+
+.subscription .img__container {
+    height: 200px;
+    overflow: hidden;
+    margin-bottom: 1.5em;
+}
+
+.subscription .title {
+    margin-bottom: 0.9em;
+}
+
+.subscription .subtitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-bottom: 0.5em;
+    font-weight: 700;
+}
+
+.subscription .content {
+    display: -ms-grid;
+    display: grid;
+    place-items: center;
+    padding: 0 2em;
+    margin-bottom: 1.8em;
+}
+
+.subscription .mail {
+    padding: 0.5em 0 0.5em 1.5em;
+    line-height: 3;
+    width: 100%;
+    border: 1px solid #d9d9d9;
+    border-radius: 0.5em;
+    margin-bottom: 1em;
+}
+
+.subscription ::-webkit-input-placeholder {
+    color: #111127;
+}
+
+.subscription :-ms-input-placeholder {
+    color: #111127;
+}
+
+.subscription ::-ms-input-placeholder {
+    color: #111127;
+}
+
+.subscription ::placeholder {
+    color: #111127;
+}
+
+.subscription .subscribe {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 700;
+    background-color: #e87800;
+    padding: 0.9em 0;
+    display: inline-block;
+    border: none;
+    border-radius: 0.5em;
+    width: 100%;
+    margin-bottom: 1.3em;
+}
+
+.subscription .text {
+    font-size: 0.9rem;
+    width: 90%;
+    text-align: center;
+}
+
+/* THE 'X' NEXT TO THE SUBSCRIBE POPUP */
+.xButton {
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    color: #ffffff;
+    font-size: 40px;
+    text-shadow: 1px 1px 1px black;
+    z-index: 200;
+}

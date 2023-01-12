@@ -27,3 +27,11 @@ shareBtns.forEach(shareBtn => {
 
     })
 })
+
+// HIDDING THE POPUP WHEN THE X IS CLICKED
+var theXButton = document.querySelector(".xButton");
+var subscriptionContainer = document.querySelector(".subscription.wrapper.active");
+
+theXButton.addEventListener("click", () => {
+    subscriptionContainer.classList.remove("active");
+});

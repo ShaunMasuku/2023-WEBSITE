@@ -17,13 +17,27 @@ function showNavBar(activePage) {
     </div>
 
     <!-- ***** Navbar Menu ***** -->
-    <ul>
+    <ul class="mainUL">
       <li><a href="index.html">Home</a></li>
-      <li><a href="websites.html">Websites</a></li>
-      <li><a href="magazine.html">Magazine</a></li>
-      <li><a href="contactUs.html">Contact Us</a></li>
+      <li class="servicesNavOption"><a>Services</a></li>
+
+    <!-- ***** Services sub menu that pops up ***** -->
+    <ul class="navSubMenu servicesMenu">
+      <li><a href="websites.html">Website Development</a></li>
+      <li><a href="hosting.html">Hosting</a></li>
+      <li><a href="businessRegistration.html">Business Registration</a></li>
     </ul>
 
+      <li class="magazineNavOption"><a>Magazine</a></li>
+
+      <!-- ***** Magazine sub menu that pops up***** -->
+    <ul class="navSubMenu magazineMenu">
+      <li><a href="aboutMagazine.html">About Young And Capable Magazine</a></li>
+      <li><a href="magazine.html">Magzine Releases</a></li>
+    </ul>
+
+      <li><a href="contactUs.html">Contact Us</a></li>
+    </ul>
     `;
 
   // JQUERY CODE BELOW
@@ -46,6 +60,9 @@ function showNavBar(activePage) {
   //CHECKING WHICH PAGE IS ACTIVE IN ORDER TO ADD THE RIGHT CLASS TO IT
   adjustForActivePage(activePage);
 
+  // SHOWING THE SUB MENUS ON CLICK
+  showSubMenu("servicesNavOption", "servicesMenu");
+  showSubMenu("magazineNavOption", "magazineMenu");
 }
 
 function adjustForActivePage(active) {
@@ -57,4 +74,19 @@ function adjustForActivePage(active) {
       tab.classList.add("active");
     }
   })
+}
+
+// SHOWING THE SUB MENUS ON CLICK
+function showSubMenu(menu, submenu) {
+  var parent = document.querySelector(`.${menu}`);
+  var popup = document.querySelector(`.${submenu}`);
+  var popups = document.querySelectorAll(".navSubMenu");
+
+  parent.addEventListener("click", () => {
+    popups.forEach(pop => {
+      pop.classList.remove("active");
+    });
+    popup.classList.add("active");
+  });
+
 }
