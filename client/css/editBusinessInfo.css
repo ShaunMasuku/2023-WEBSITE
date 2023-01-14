@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: #659dd5;
+}
+
+body {
+    padding: 10px 2.5%;
+}
+
+.mainHeading {
+    color: white;
+    text-align: center;
+    margin: 60px auto;
+}
+
+.editInfoSection .info {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.editInfoSection .info h4 {
+    color: white;
+}
+
+.editInfoSection .info .infoInputs {
+    background-color: #bac5d2;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px 2px #245689;
+}
+
+.infoInputs .labelAndInput {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.infoInputs .labelAndInput label {
+    font-size: 18px;
+}
+
+.infoInputs .labelAndInput input {
+    height: 35px;
+    padding-left: 15px;
+    border-radius: 4px;
+    border: 1px solid #00000056;
+}
+
+.infoInputs .labelAndInput select,
+.infoInputs .labelAndInput option {
+    height: 35px;
+}
+
+.infoInputs .labelAndInput textarea {
+    padding: 10px;
+    min-height: 200px;
+}
+
+.infoInputs .labelAndInput input:disabled {
+    background-color: #9ca7b383;
+}
+
+.infoInputs .labelAndInput input:focus,
+.infoInputs .labelAndInput input:active,
+.infoInputs .labelAndInput textarea:focus,
+.infoInputs .labelAndInput textarea:active {
+    outline: none;
+}
+
+/* BUTTONS AT THE BOTTOM */
+
+.buttonGroup {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px auto;
+}
+
+.buttonGroup .infoButton {
+    width: 160px;
+    height: 50px;
+    border-radius: 5px;
+    box-shadow: 0px 1px 5px 1px #0000007a;
+}
+
+.buttonGroup .infoButton:hover {
+    transform: scale(1.01);
+}
+
+.infoButton#saveInfoButton {
+    background-color: #0e2d4d;
+    color: white;
+}
+
+.infoButton#saveInfoButton:hover {
+    background-color: #020d18;
+}
+
+.infoButton#cancelButton:hover{
+    background-color: #c8c8c8;
+}

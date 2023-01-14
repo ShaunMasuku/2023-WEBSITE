@@ -92,6 +92,13 @@ Navigation Bar (HERO)
     transition: transform 0.2s ease;
 }
 
+.navbar ul li.clientPortal {
+    background-color: #e97020;
+    padding: 5px;
+    color: white !important;
+    border-radius: 2px;
+}
+
 .navbar ul li a.active,
 .navbar ul li a:active,
 .navbar ul li a:hover,
@@ -111,6 +118,12 @@ Navigation Bar (HERO)
     .navbar ul {
         width: 60%;
         margin-right: 10px;
+    }
+}
+
+@media(max-width:870px) {
+    .navbar ul li a {
+        font-size: 18px;
     }
 }
 
@@ -177,6 +190,10 @@ Navigation Bar (HERO)
 .navbar.navOnScroll ul li a {
     color: black;
     transition: transform 0.2s ease;
+}
+
+.navbar.navOnScroll ul li.clientPortal a {
+    color: white !important;
 }
 
 .navbar.navOnScroll ul li a.active {

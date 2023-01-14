@@ -11,19 +11,36 @@
 
 <body>
     <h1 class="mainHeading">LTI Tech Group Client Portal</h1>
-    <form>
-        <h3>Login</h3>
 
-        <label for="username">Username</label>
-        <input type="text" placeholder="Email or Phone" id="username">
+    <!-- MAIN CONTAINER -->
+    <div class="main">
+        <input type="checkbox" id="chk" aria-hidden="true">
 
-        <label for="password">Password</label>
-        <input type="password" placeholder="Password" id="password">
+        <!-- SIGN UP FORM -->
+        <div class="signup">
+            <form>
+                <label for="chk" aria-hidden="true">Sign up</label>
+                <small>Get Access To Our Web Development And Hosting Plans</small>
+                <input type="email" placeholder="Email" required="">
+                <input type="password" placeholder="Password" required="">
+                <input type="password" placeholder="Confirm Password" required="">
+                <button>Sign up</button>
+            </form>
+        </div>
 
-        <button>Log In</button>
-        <a href="portal.html">login</a>
-        <a href="" class="forgotPassword"><small>Forgot Password?</small></a>
-    </form>
+        <!-- SIGN IN FORM -->
+        <div class="login">
+            <form>
+                <label for="chk" aria-hidden="true">Login</label>
+                <input type="email" placeholder="Email" required="">
+                <input type="password" placeholder="Password" required="">
+                <button>Login</button>
+                <a href="portal.html">login</a>
+                <a href="forgotPassword.html">Forgot Password?</a>
+            </form>
+        </div>
+
+    </div>
 
     <!--JAVASCRIPT-->
     <script src="js/app.js"></script>

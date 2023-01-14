@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Your Business Information</title>
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/editBusinessInfo.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <section class="editInfoSection">
+        <h2 class="mainHeading">Edit Business And Personal Information</h2>
+
+        <form>
+            <!-- PERSONAL INFORMATION -->
+            <div class="info" id="personalInfo">
+                <h4>Personal Information</h4>
+                <div class="row infoInputs">
+                    <div class="col-md-6 labelAndInput">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" disabled="disabled">
+                    </div>
+                    <div class="col-md-6 labelAndInput">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" disabled="disabled">
+                    </div>
+                    <div class="col-md-6 labelAndInput">
+                        <label for="emailAddress">Email Address</label>
+                        <input type="email" id="emailAddress" disabled="disabled">
+                    </div>
+                    <div class="col-md-6 labelAndInput">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="tel" id="phoneNumber">
+                    </div>
+                </div>
+            </div>
+
+            <!-- BUSINESS INFORMATION -->
+            <div class="info" id="businessInfo">
+                <h4>Business Information</h4>
+                <div class="row infoInputs">
+                    <!-- BUSINESS NAME -->
+                    <div class="col-12 labelAndInput">
+                        <label for="firstname">Business Name</label>
+                        <input type="text" id="firstname">
+                    </div>
+                    <!-- ADDRESS 1 -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="addressLine1">Address Line 1</label>
+                        <input type="text" id="addressLine1">
+                    </div>
+                    <!-- ADDRESS 2 -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="addressLine2">Address Line 2</label>
+                        <input type="text" id="addressLine2">
+                    </div>
+                    <!-- CITY -->
+                    <div class="col-md-3 labelAndInput">
+                        <label for="city">City</label>
+                        <input type="text" id="city">
+                    </div>
+                    <!-- PROVINCE -->
+                    <div class="col-md-3 labelAndInput">
+                        <label for="province">State/Province</label>
+                        <input type="text" id="province">
+                    </div>
+                    <!-- ZIP CODE -->
+                    <div class="col-md-3 labelAndInput">
+                        <label for="zipCode">Zip Code</label>
+                        <input type="number" id="zipCode">
+                    </div>
+                    <!-- COUNTRY, OPTIONS ARE LOADED DYNAMICALLY WITH JAVASCRIPT -->
+                    <div class="col-md-3 labelAndInput">
+                        <label for="country">Country</label>
+                        <select id="country" name="country">
+                        </select>
+                    </div>
+                    <!-- BUSINESS PROFILE -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="businessProfile">Business Profile</label>
+                        <input type="file" id="businessProfile">
+                    </div>
+                    <!-- OTHER BUSINESS DOCUMENTS -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="otherBusinessDocuments">Other Business Documents(e.g. Business Logo)</label>
+                        <input type="file" id="otherBusinessDocuments" multiple>
+                    </div>
+                    <!-- OTHER BUSINESS INFORMATION -->
+                    <div class="col-md-12 labelAndInput">
+                        <label for="additionalBusinessInfo">Other Business Information (Any information that could be
+                            used
+                            as
+                            content on your website)</label>
+                        <textarea name="" id="additionalBusinessInfo"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECURITY INFORMATION -->
+            <div class="info" id="securityInfo">
+                <h4>Security & Login Information</h4>
+
+                <div class="row infoInputs">
+                    <h5>Change Your Login Details</h5>
+                    <!-- CURRENT PASSWORD -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="currentPassword">Current Password</label>
+                        <input type="password" id="currentPassword">
+                    </div>
+                    <div class="col-md-6"></div>
+                    <!-- NEW EMAIL -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="newEmail">New Email Address</label>
+                        <input type="email" id="newEmail">
+                    </div>
+                    <div class="col-md-6"></div>
+                    <!-- NEW PASSWORD -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="newPassword">New Password</label>
+                        <input type="password" id="newPassword">
+                    </div>
+                    <!-- CONFIRM PASSWORD -->
+                    <div class="col-md-6 labelAndInput">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword">
+                    </div>
+                </div>
+            </div>
+
+            <!-- EMAIL PREFERENCES -->
+            <div class="info" id="emailPreferences">
+                <h4>Email Preferences</h4>
+
+                <div class="infoInputs">
+                    <!-- GENERAL EMAILS -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="generalEmails" checked>
+                        <label for="generalEmails"> General Emails - Any account related emails</label>
+                    </div>
+                    <!-- INVOICE EMAILS -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="invoiceEmails" checked>
+                        <label for="generalEmails"> Invoice Emails - New Invoices, Reminders, & Overdue Notices</label>
+                    </div>
+                    <!-- MAGAZINE EMAILS -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="magazineEmails" checked>
+                        <label for="generalEmails">Young And Capable Magazine - Get Notifications on the Latest Article
+                            Releases</label>
+                    </div>
+                    <!-- TECH BLOGS EMAILS -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="blogEmails" checked>
+                        <label for="generalEmails">Get Notifications on the Latest Tech Blog
+                            Releases</label>
+                    </div>
+                    <!-- NEWS AND UPDATES -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="newsEmails" checked>
+                        <label for="generalEmails">News And Updates - Get the Latest News on LTI Tech Group and the
+                            World Of Tech and Information Technology</label>
+                    </div>
+
+                </div>
+
+                <div class="infoInputs">
+                    <h6>We would like to send you occasional news, information and special offers by email. To join our
+                        mailing list, simply tick the box below. You can unsubscribe at any time.</h6>
+
+                    <!-- UNSUBSCRIBE OPTION -->
+                    <div class="checkBoxGroup">
+                        <input type="checkbox" name="" id="subscribeOption" checked>
+                        <label for="generalEmails">Subscribe</label>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BUTTONS AT THE BOTTOM -->
+            <div class="buttonGroup">
+                <button class="infoButton" id="saveInfoButton">Save Changes</button>
+                <button class="infoButton" type="button" id="cancelButton"
+                    onClick="window.location.reload();">Cancel</button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/editBusinessInfo.js"></script>
+
+</body>
+
+</html>

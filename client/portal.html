@@ -54,10 +54,10 @@
             <!-- THIS ROW SHOWS THE THREE OPTION BOXES -->
             <div class="row">
                 <!-- ORDER NEW SERVICE OPTION -->
-                <div class="col-sm-12 col-md-4">
+                <div class="col-sm-12 col-md-6 col-lg-3">
                     <a href="newService.html">
                         <div class="portalOption">
-                            <i class="fa-solid fa-server"></i>
+                            <i class="fa-solid fa-server bigI"></i>
                             <div class="info">
                                 <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
                                 <div class="big">0</div>
@@ -69,33 +69,51 @@
                 </div>
 
                 <!-- LAUNCH A NEW TICKET OPTION -->
-                <div class="col-sm-12 col-md-4">
-                    <div class="portalOption">
-                        <i class="fa-solid fa-comments"></i>
-                        <div class="info">
-                            <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
-                            <div class="big">0</div>
-                            <small class="small">TICKETS</small>
+                <div class="col-sm-12 col-md-6 col-lg-3">
+                    <a href="supportTicket.html">
+                        <div class="portalOption">
+                            <i class="fa-solid fa-comments bigI"></i>
+                            <div class="info">
+                                <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                                <div class="big">0</div>
+                                <small class="small">TICKETS</small>
+                            </div>
+                            <div class="sentence">Launch A New Ticket</div>
                         </div>
-                        <div class="sentence">Launch A New Ticket</div>
-                    </div>
+                    </a>
+                </div>
+
+                <!-- EDIT BUSINESS INFORMATION OPTION -->
+                <div class="col-sm-12 col-md-6 col-lg-3">
+                    <a href="editBusinessInfo.html">
+                        <div class="portalOption">
+                            <div class="info">
+                                <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                                <div class="big"><i class="fa-solid fa-briefcase"></i></div>
+                                <small class="small">BUSINESS INFO</small>
+                            </div>
+                            <div class="sentence">Edit Your Business Information</div>
+                        </div>
+                    </a>
                 </div>
 
                 <!-- PAY YOUR INVOICES OPTION -->
-                <div class="col-sm-12 col-md-4">
-                    <div class="portalOption">
-                        <i class="fa-solid fa-credit-card"></i>
-                        <div class="info">
-                            <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
-                            <div class="unpaidInvoices big">0</div>
-                            <small class="small">INVOICES</small>
+                <div class="col-sm-12 col-md-6 col-lg-3">
+                    <a href="invoices.html">
+                        <div class="portalOption">
+                            <i class="fa-solid fa-credit-card bigI"></i>
+                            <div class="info">
+                                <!-- SHOWS TOTAL NUMBER OF SERVICES (CHANGES DYNAMICALLY)-->
+                                <div class="unpaidInvoices big">0</div>
+                                <small class="small">INVOICES</small>
+                            </div>
+                            <!-- THIS SENTENCE WILL CHANGE ACCORDING TO WHETHER INVOICES HAVE BEEN PAID -->
+                            <div class="invoice sentence">
+                                <div class="paidMessage">Your Invoices Are All Paid</div>
+                                <div class="unpaidMessage">Unpaid Invoices</div>
+                            </div>
                         </div>
-                        <!-- THIS SENTENCE WILL CHANGE ACCORDING TO WHETHER INVOICES HAVE BEEN PAID -->
-                        <div class="invoice sentence">
-                            <div class="paidMessage">Your Invoices Are All Paid</div>
-                            <div class="unpaidMessage">Unpaid Invoices</div>
-                        </div>
-                    </div>
+                    </a>
                 </div>
             </div>
 

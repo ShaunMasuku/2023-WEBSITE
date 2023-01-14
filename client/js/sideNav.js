@@ -40,7 +40,7 @@ function loadSideNav() {
                     <div id="nameAndSurname">Anelisa Mdingi</div>
                     <div id="emailAddress">anelisamdingi@gmail.com</div>
                     <br>
-                    <a href="changeInfo.html">
+                    <a href="editBusinessInfo.html">
                         <div class="button">Update</div>
                     </a>
                 </div>

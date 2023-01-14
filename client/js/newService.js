@@ -65,9 +65,8 @@ let i = 1;
 // WHEN THE NEXT BUTTON IS CLICKED
 nextButton.addEventListener("click", () => {
     //STOP AT NUMBER 2 EVEN WITH MULTIPLE CLICKS
-    if (i == 2) {
+    if (i == 1) {
         nextButton.classList.add("inactive");
-        submitButton.classList.add("active");
         cornerTotal.classList.add("inactive");
         i++;
         // SELECT THE CURRENT SECTION
@@ -79,8 +78,8 @@ nextButton.addEventListener("click", () => {
         })
         //THE ADD THE ACTIVE CLASS TO THE CURRENT SECTION
         currentSection.classList.add("active");
-    } else if (i == 3) {
-        i = 3;
+    } else if (i == 2) {
+        i = 2;
     } else {
         nextButton.classList.remove("inactive");
         submitButton.classList.remove("active");
@@ -109,7 +108,6 @@ previousButton.addEventListener("click", () => {
         i = 1;
     } else {
         nextButton.classList.remove("inactive");
-        submitButton.classList.remove("active");
         cornerTotal.classList.remove("inactive");
         i--;
         // SELECT THE CURRENT SECTION

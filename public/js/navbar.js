@@ -19,6 +19,7 @@ function showNavBar(activePage) {
     <!-- ***** Navbar Menu ***** -->
     <ul class="mainUL">
       <li><a href="index.html">Home</a></li>
+      <li class="clientPortal"><a href="../client/index.html" target="_blank">Client Portal</a></li>
       <li class="servicesNavOption"><a>Services</a></li>
 
     <!-- ***** Services sub menu that pops up ***** -->

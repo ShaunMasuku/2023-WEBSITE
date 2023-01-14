@@ -29,6 +29,7 @@ function showFooter() {
         <div class="col-xs-6 col-md-3">
           <h6>Quick Links</h6>
           <ul class="footer-links">
+            <li><a href="#">Client Portal</a></li>
             <li><a href="websites.html">Website Development Services</a></li>
             <li><a href="hosting.html">Hosting Services</a></li>
             <li><a href="businessRegistration.html">Business Registration Services</a></li>
