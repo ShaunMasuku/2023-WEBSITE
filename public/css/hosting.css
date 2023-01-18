@@ -49,6 +49,15 @@ html {
     background-image: url(/public/assets/images/reserve.jpg);
 }
 
+.pricingSection .plan.hostingPackage.domain {
+    background-image: url(/public/assets/images/domain.jpg);
+}
+
+.pricingSection .plan.hostingPackage.sslCertificate {
+    background-image: url(/public/assets/images/sslcertificate.jpg);
+}
+
+
 /* --------------- */
 
 .plan h3 {

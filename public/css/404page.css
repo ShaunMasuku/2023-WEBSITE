@@ -1,0 +1,35 @@
+body {
+    background-color: #e97020;
+
+}
+
+.mainbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.the404container {
+    font-size: 200px;
+    color: #084e62;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+
+.msg {
+    text-align: center;
+    font-family: 'Nunito Sans', sans-serif;
+    color: #ffffff;
+    font-size: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: #084e62;
+}
+
+a:hover {
+    text-decoration: underline;
+}
