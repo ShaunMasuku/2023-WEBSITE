@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAASTEC Admin</title>
+    <title>My Invoices</title>
+    <link rel="icon" href="assets/LOGO.png">
 
     <!--FONTS FROM FONTAWESOME.COM-->
     <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
@@ -41,7 +42,116 @@
     <nav class="portalSideNav">
         <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
     </nav>
-    
+
+    <!-- MY INVOICES SECTION -->
+    <section class="myInvoicesSection">
+        <h1 class="mainHeading">Invoices</h1>
+        <h5 class="secondaryHeading">Your invoice history with us</h5>
+
+        <!-- Main Container -->
+        <div class="container mainContainer">
+
+            <!-- FILTER ROW -->
+            <div class="filterRow">
+                <div class="text">View</div>
+                <div class="filterButton">
+                    <div class="changingText">All Entries</div>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="filterOptions">
+                    <div class="option" id="all">All Entries</div>
+                    <div class="option" id="paid">Paid</div>
+                    <div class="option" id="owing">Owing</div>
+                    <div class="option" id="upcoming">Upcoming</div>
+                    <div class="option" id="canceled">Canceled</div>
+                </div>
+            </div>
+
+            <!-- SORTING ROW -->
+            <div class="row sortingRow">
+                <!-- INVOICE# -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Invoice#</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- INVOICE DATE -->
+                <div class="col-3 sortingCategory">
+                    <div class="label">Invoice Date</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- DUE DATE -->
+                <div class="col-3 sortingCategory">
+                    <div class="label">Due Date</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- TOTAL -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Total</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- STATUS -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Status</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- INVOICES ROW -->
+            <div class="row invoicesRow">
+                <!-- EACH ROW INSIDE THIS CONTAINER IS AN INVOICE -->
+                <div class="container-fluid invoicesContainer">
+
+                    <!-- INVOICE (TO BE ADDED WITH PHP)-->
+                    <a href="viewInvoice.html" class="row invoice">
+                        <!-- INVOICE NUMBER -->
+                        <div class="col-2 detail" id="invoiceNumber">
+                            1
+                        </div>
+                        <!-- INVOICE DATE -->
+                        <div class="col-3 detail" id="invoiceDate">
+                            22/05/2022
+                        </div>
+                        <!-- DUE DATE -->
+                        <div class="col-3 detail" id="dueDate">
+                            30/05/2022
+                        </div>
+                        <!-- TOTAL -->
+                        <div class="col-2 detail" id="total">
+                            R499
+                        </div>
+                        <!-- STATUS -->
+                        <div class="col-2 detail Paid" id="status">
+                            Paid
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- SHOW TOTAL INVOICES -->
+            <div class="row totalInvoicesRow">
+                <div class="statement">
+                    You Have <span id="totalInvoices">3</span> Outstanding Invoices
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
 
     <!--JAVASCRIPT CODE BELOW-->
 

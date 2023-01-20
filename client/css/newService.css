@@ -5,326 +5,174 @@
     user-select: none;
 }
 
-body {
-    background-color: #002e5c !important;
-}
-
 /*THE SERVICE PURCHASE SECTION*/
 .servicePurchase {
-    margin-top: 60px;
     color: white;
     padding: 20px 200px;
 }
 
-.servicePurchase h1 {
+.servicePurchase h1,
+.servicePurchase h4 {
     text-align: center;
     margin-bottom: 30px;
 }
 
-.menuGroup {
-    display: none;
-    flex-direction: column;
-    margin-bottom: 50px;
+
+.servicePurchase {
+    padding: 70px;
 }
 
-.menuGroup.active {
-    display: flex;
-}
-
-.menuGroup h4 {
+.servicePurchase .heading {
     text-align: center;
-}
-
-.labelAndInput {
-    display: flex;
-    flex-direction: column;
-    margin-top: 40px;
-}
-
-.labelAndInput input,
-.labelAndInput textarea {
-    height: 35px;
-    background-color: #ffffff64;
-    border: none;
     color: white;
-    padding: 10px;
-    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 30px;
 }
 
-.labelAndInput textarea {
-    padding: 5px;
-    min-height: 100px;
-}
-
-.labelAndInput input[type="file"] {
-    padding: 0px;
-}
-
-.labelAndInput input:active,
-.labelAndInput input:focus,
-.labelAndInput textarea:focus,
-.labelAndInput textarea:active {
-    outline: none;
-}
-
-.labelAndInput select {
-    height: 35px;
-    background-color: #ffffff93;
-    border: none;
-    padding: 1px;
-    font-size: 20px;
-}
-
-.white {
-    color: white;
-}
-
-.buttonGroup {
-    display: flex;
-    justify-content: space-between;
-    width: 300px;
-    margin: auto;
-}
-
-.nextButton,
-.previousButton,
-.submitButton {
-    width: 140px;
-    height: 40px;
-    background-color: #d9671c;
-    border: none;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 3px;
-    box-shadow: 1px 1px 5px 1px #0000007a;
-}
-
-.nextButton:hover,
-.previousButton:hover,
-.submitButton:hover {
-    transform: scale(1.03);
-    cursor: pointer;
-}
-
-.nextButton.inactive {
-    display: none;
-}
-
-.submitButton {
-    display: none;
-}
-
-.submitButton.active {
-    display: flex;
-}
-
-/* THIS IS THE TOTAL DISPLAYED ON THE TOP-RIGHT CORNER */
-.totalDisplay {
-    position: fixed;
-    top: 100px;
-    right: 40px;
-    background-color: #d9671c;
-    color: white;
-    min-width: 240px;
-    height: 70px;
-    border-radius: 3px;
-    padding: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 1px 1px 20px 2px #0000008f;
-}
-
-.totalDisplay.inactive {
-    display: none;
-}
-
-.numberWithR {
-    font-size: 35px;
-    color: #00203c;
-    font-weight: 600;
-}
-
-/* THIS IS THE ORANGE SECTION ON THE RIGHT */
-.totalDisplayOnRight {
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    background-color: #d9671c;
-    color: white;
-}
-
-.bigNumber {
-    color: #00203c;
-    font-size: 40px;
-    font-weight: 600;
-}
-
-.guaranteedSupport {
-    background-color: #87878744;
-    padding: 15px;
-    margin-top: 10px;
-    border-radius: 8px;
-}
-
-#paymentButton {
-    border: none;
-    background-color: #00203c;
-    color: white;
-    height: 40px;
-    border-radius: 5px;
-    margin-top: 20px;
-    box-shadow: 1px 1px 5px 1px #00000071;
-}
-
-#paymentButton:hover {
-    transform: scale(1.01);
-}
-
-/* THIS IS THE PAYMENT SECTION ON THE LEFT WITH THE MULTIPLE PAYMENT OPTIONS AND NAV*/
-.tabsParent {
-    background-color: #0000003b;
+.servicePurchase .plan {
     padding: 0;
-}
-
-.tabs {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    background-color: #2020203f;
-    color: #023c6f;
-}
-
-.tabs h3 {
-    padding: 10px;
-    cursor: pointer;
-    margin: 0;
-    font-size: 20px;
-    border-radius: 10px;
-}
-
-.tabs h3.active {
-    border-radius: 5px 5px 0px 0px;
-}
-
-.tabs .active {
-    background-color: #ffffff63;
-    color: white;
-    box-shadow: 0px -1px 5px -1px white;
-}
-
-.tab-content {
-    padding: 20px;
-}
-
-.tab-content .tabChild {
-    display: none;
-}
-
-.tab-content .tabChild.active {
-    display: block;
-}
-
-.tab-content .labelAndInput {
-    margin-top: 0;
-    margin-bottom: 20px;
-}
-
-.tab-content .labelAndInput.cvv {
-    position: relative;
-}
-
-.tab-content .labelAndInput label {
-    margin-bottom: 10px;
-}
-
-.tab-content .labelAndInput input {
-    border-radius: 4px;
-    height: 30px;
-    font-size: 17px;
-    background-color: #ffffffd9;
-    box-shadow: 0px 1px 5px 1px #00000059;
-    color: black;
-}
-
-.expiryAndCVV {
-    display: flex;
-}
-
-.combinedDates {
-    display: flex;
-}
-
-.combinedDates input {
-    width: 24%;
-    margin-left: 3px;
-}
-
-.aboutCVV {
-    position: absolute;
-    background-color: black;
-    border-radius: 50%;
-    padding: 2px;
-    width: 17px;
-    height: 17px;
-    font-size: 13px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    margin-left: 3px;
-}
-
-.aboutCVV:hover {
-    cursor: pointer;
-    transform: scale(1.15);
-}
-
-/*THE THANK YOU SECTION*/
-.thankYouSection {
-    position: fixed;
-    width: 100vw;
-    height: 100vh;
-    left: 0;
-    top: -100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #cee8ff;
-    transition: top 1.5s ease-in;
-    z-index: 100 !important;
-    flex-direction: column;
-}
-
-.thankYouSection.show {
-    top: 0;
-    background: linear-gradient(45deg, #d9671c, #022d53);
-    animation: gradientAnimation 10s ease infinite;
-    background-size: 400% 400%;
-}
-
-.thankYouSection h5,
-.thankYouSection h1 {
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    color: #dbeeff;
     text-align: center;
-    text-shadow: 0.5px 1px #575757;
+    color: #333;
+    position: relative;
+    margin: 4%;
+    box-shadow: 1px 1px 10px 1px black;
+    border-radius: 60px;
+    transition: all 0.2s ease;
+    height: 360px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transform: scale(1);
 }
 
-.thankYouSection h1 {
-    font-size: 60px;
+.servicePurchase .plan:hover {
+    transform: scale(1.02);
 }
 
-@keyframes gradientAnimation {
-    0% {
-        background-position: 0 50%;
-    }
+.servicePurchase .plan::before {
+    position: absolute;
+    content: " ";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: #00000029;
+    z-index: -1;
+    border-radius: 60px;
+}
 
-    50% {
-        background-position: 100% 50%;
-    }
+.servicePurchase .plan.bronze {
+    background-image: url(/client/assets/bronze1.jpg);
 
-    100% {
-        background-position: 0 50%;
-    }
+}
+
+.servicePurchase .plan.businessRegistration {
+    background-image: url(/client/assets/reserve.jpg);
+}
+
+.servicePurchase .plan.hosting {
+    background-image: url(/client/assets/reserve.jpg);
+}
+
+.servicePurchase .plan.domainRegistration {
+    background-image: url(/client/assets/domain.jpg);
+}
+
+.servicePurchase .plan.sslCertificate {
+    background-image: url(/client/assets/sslcertificate.jpg);
+}
+
+.servicePurchase .plan.custom {
+    background-image: url(/client/assets/custom1.jpg);
+}
+
+.servicePurchase .plan.ecommerce {
+    background-image: url(/client/assets/ecommerce1.jpg);
+}
+
+.servicePurchase .plan.premium {
+    background-image: url(/client/assets/premium1.jpg);
+}
+
+/* --------------- */
+
+.plan h3 {
+    z-index: 1;
+    font-size: 30px;
+    font-weight: normal;
+    width: 100%;
+    height: 100px;
+    background-color: #ef8400;
+    padding-top: 20px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.plan .smallToFit {
+    display: block;
+    font-size: 24px;
+}
+
+.plan .price {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+    font-weight: 600;
+    color: white;
+}
+
+/* --------------- */
+
+.plan .signup {
+    color: white;
+    width: 150px;
+    height: 42px;
+    background-color: #014288;
+    border: none;
+    border-radius: 5px;
+}
+
+.plan .signup:hover {
+    transform: scale(1.01);
+    background-color: #014995;
+}
+
+.plan .signup:active {
+    transform: scale(0.99);
+}
+
+/* --------------- */
+
+.plan ul {
+    padding: 0px 40px;
+    list-style: none;
+}
+
+.plan ul li {
+    padding: 10px 0;
+    border-top: 1px solid #979797;
+    color: white;
+    font-size: larger;
+}
+
+/* ---------------- */
+
+.servicePurchase small {
+    display: block;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+}
+
+/* FOOTER */
+.portalFooter {
+    width: 100%;
+    height: 90px;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    box-shadow: -1px 1px 5px 1px grey;
 }

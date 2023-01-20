@@ -107,6 +107,18 @@ body {
     background-color: #020d18;
 }
 
-.infoButton#cancelButton:hover{
+.infoButton#cancelButton:hover {
     background-color: #c8c8c8;
+}
+
+/* FOOTER */
+.portalFooter {
+    width: 100%;
+    height: 90px;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    box-shadow: -1px 1px 5px 1px grey;
 }
