@@ -1,0 +1,167 @@
+/* THE INVOICE (FOR PRINTING) */
+* {
+    visibility: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 0px !important;
+}
+
+.invoice#invoice {
+    visibility: visible;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.invoice#invoice * {
+    visibility: visible;
+}
+
+
+/* FIRST ROW */
+.invoice#invoice {
+    background-color: white;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 10px 0px black;
+}
+
+.invoice#invoice .logoAndHeading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.invoice#invoice .invoiceLogo {
+    width: 30%;
+}
+
+.invoice#invoice .invoiceLogo img {
+    width: 100%;
+}
+
+.invoice#invoice .logoAndHeading .heading h1 {
+    font-size: 53px;
+}
+
+.invoice#invoice .logoAndHeading .heading #invoiceNumber {
+    font-size: 25px;
+    text-align: right;
+}
+
+/* SECOND ROW */
+.invoiceDetails {
+    display: flex;
+    flex-direction: column;
+}
+
+.invoiceDetails .detail {
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 50px;
+    margin-top: 10px !important;
+}
+
+.invoiceDetails .detail * {
+    width: 50%;
+    text-align: right;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.invoiceDetails .detail.invoiceStatus #invoiceStatus {
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.invoiceDetails .detail.invoiceStatus #invoiceStatus.Paid {
+    color: green;
+}
+
+.invoiceDetails .detail.invoiceStatus #invoiceStatus.Owing {
+    color: #c00000;
+}
+
+.invoiceDetails .detail.invoiceStatus #invoiceStatus.Upcoming {
+    color: #025385;
+}
+
+.invoiceDetails .detail.invoiceStatus #invoiceStatus.Canceled {
+    color: gray;
+}
+
+.invoiceDetails .detail.balanceDue {
+    background-color: #dff1fb;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+/* THIRD ROW */
+.tableHeader {
+    margin-top: 30px !important;
+    background-color: #025385;
+    height: 50px;
+    color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.tableHeader .heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* FOURTH ROW */
+.service {
+    min-height: 50px;
+    border-bottom: 0.5px solid #f3e3d0;
+}
+
+.service .category {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* FIFTH ROW */
+.invoiceTotalDetails {
+    display: flex;
+    flex-direction: column;
+    border-top: 2px solid #e68106;
+}
+
+.invoiceTotalDetails .detail {
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 40px;
+}
+
+.invoiceTotalDetails .detail * {
+    width: 50%;
+    text-align: right;
+    font-size: 17px;
+    padding: 5px;
+}
+
+.invoiceTotalDetails .detail.total {
+    font-weight: 600;
+}
+
+/* SIXTH ROW */
+.termsRow {
+    margin-top: 30px !important;
+}

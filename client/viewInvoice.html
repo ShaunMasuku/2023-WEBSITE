@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Invoice</title>
+    <link rel="icon" href="assets/LOGO.png">
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/viewInvoice.css" media="screen">
+    <link rel="stylesheet" href="css/printInvoice.css" media="print">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <!-- VIEW INVOICE SECTION -->
+    <section class="myInvoicesSection">
+        <h1 class="mainHeading">View Invoice</h1>
+        <h4 class="secondaryHeading">#<span id="invoiceNumber">1</span> - <span id="invoiceDate">22/05/2022</span></h5>
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10">
+
+                        <!-- THE INVOICE (WILL BE LOADED WITH PHP) -->
+                        <div class="invoice" id="invoice">
+
+                            <!-- ROW 1 - LOGO AND INVOICE NUMBER -->
+                            <div class="logoAndHeading">
+                                <!-- LTI TECH GROUP LOGO -->
+                                <div class="invoiceLogo">
+                                    <img src="assets/LOGO.png">
+                                </div>
+                                <!-- HEADING 'INVOICE' -->
+                                <div class="heading">
+                                    <h1>INVOICE</h1>
+                                    <div id="invoiceNumber">#2205202203</div>
+                                </div>
+                            </div>
+
+                            <!-- ROW 2 - LTI TECH GROUP, BILL TO, DATE, TERMS, PO NUMBER,BALANCE DUE -->
+                            <div class="row row2">
+
+                                <!-- OUR NAME, AND BILL TO -->
+                                <div class="col-6 addressColumn">
+                                    <h5>LTI TECH GROUP (PTY) LTD</h5>
+                                    <br>
+                                    <div class="billToSection">
+                                        <h6>Bill To:</h6>
+                                        <h5 id="businessName">UMNOTHO TRADING (PTY) LTD</h5>
+                                        <h6 id="address">
+                                            <div id="addressLine1">18188 CNR ABLAZE & ABILTY STR</div>
+                                            <div id="addressLine2">BRAAM FISHERVILLE EXT 13</div>
+                                            <div id="city">JOHANNESBURG</div>
+                                            <div id="province">GAUTENG</div>
+                                            <div id="country">SOUTH AFRICA</div>
+                                            <div id="zipCode">1724</div>
+                                        </h6>
+                                    </div>
+                                </div>
+
+                                <!-- INVOICE DETAILS -->
+                                <div class="col-6 invoiceDetails">
+                                    <div class="detail date">
+                                        <label>Date:</label>
+                                        <div id="invoiceDate">22/05/2022</div>
+                                    </div>
+                                    <div class="detail terms">
+                                        <label>Payment Terms:</label>
+                                        <div id="invoiceTerms">50% Deposit</div>
+                                    </div>
+                                    <div class="detail invoiceStatus">
+                                        <label>Invoice Status:</label>
+                                        <div id="invoiceStatus">Paid</div>
+                                    </div>
+                                    <div class="detail balanceDue">
+                                        <label>Balance Due:</label>
+                                        <div class="due">R<span id="invoiceBalanceDue">8000.00</span></div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <!-- ROW 3 - TABLE HEADER (THE BLUE ONE)-->
+                            <div class="row tableHeader">
+                                <div class="col-6 heading">Item</div>
+                                <div class="col-2 heading">Quantity</div>
+                                <div class="col-2 heading">Unit Cost</div>
+                                <div class="col-2 heading">Amount</div>
+                            </div>
+
+                            <!-- ROW 4 - EACH ROW IS A SERVICE -->
+                            <div class="row service">
+                                <!-- SERVICE NAME -->
+                                <div class="col-6 category" id="serviceName">
+                                    Custom Web App Development.
+                                </div>
+                                <!-- QUANTITY -->
+                                <div class="col-2 category" id="serviceQuantity">
+                                    1
+                                </div>
+                                <!-- COST PER UNIT SERVICE -->
+                                <div class="col-2 category" id="serviceUnitCost">
+                                    R8000.00
+                                </div>
+                                <!-- TOTAL AMOUNT FOR THE SERVICE -->
+                                <div class="col-2 category" id="serviceAmount">
+                                    R8000.00
+                                </div>
+                            </div>
+
+                            <!-- ROW 5 - SHOWS THE SUBTOTAL, TAX, AND TOTAL -->
+                            <div class="row">
+                                <div class="col-7">
+                                    <!-- FOR SPACING,NOTHING GOES IN HERE -->
+                                </div>
+                                <div class="col-5 invoiceTotalDetails">
+                                    <div class="detail subTotal">
+                                        <label>Subtotal:</label>
+                                        <div id="invoiceSubtotal">R8000.00</div>
+                                    </div>
+                                    <div class="detail tax">
+                                        <label>TAX(0%):</label>
+                                        <div id="invoiceTax">R0.00</div>
+                                    </div>
+                                    <div class="detail total">
+                                        <label>Balance Due:</label>
+                                        <div class="totalToBePaid">R<span id="invoiceBalanceDue">8000.00</span></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- ROW 6 - TERMS OF INVOICE -->
+                            <div class="row termsRow">
+                                <h5 class="heading">Terms:</h5>
+                                <div id="invoiceTerms">The development of the web app will commence once the initial
+                                    deposit of 50% has
+                                    been made
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- NAVIGATION BUTTONS NEXT TO THE INVOICE -->
+                    <div class="col-lg-2 navigation">
+                        <h3 class="heading">Actions</h3>
+                        <div class="option"><i class="fa-solid fa-credit-card"></i></i>Pay Now</div>
+                        <div class="option" onclick="window.print()"><i class="fa-solid fa-print"></i>Print</div>
+                        <div class="option"><i class="fa-solid fa-download"></i>Download</div>
+                        <a href="invoices.html" class="option"><i class="fa-solid fa-angles-left"></i>Go Back</a>
+                    </div>
+
+                </div>
+            </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
+
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/viewInvoice.js"></script>
+
+</body>
+
+</html>

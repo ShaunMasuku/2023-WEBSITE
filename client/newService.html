@@ -6,6 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Purchase New Service</title>
+    <link rel="icon" href="assets/LOGO.png">
 
     <!--FONTS FROM FONTAWESOME.COM-->
     <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
@@ -20,6 +21,15 @@
 </head>
 
 <body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
     <!--BUTTON AT THE CORNER-->
     <div class="cornerButton">
         <div class="staticButton">
@@ -35,162 +45,181 @@
 
     <section class="servicePurchase">
         <h1>Purchase Our Services</h1>
+        <h4>Choose The Packages You Want To Purchase Below</h4>
 
-        <!-- THIS IS THE FULL FORM CONTAINING BASIC INFO, PACKAGE CHOICES, FILE UPLOADS, AND PAUMENTS -->
-        <!-- THIS IS THE FULL FORM CONTAINING BASIC INFO, PACKAGE CHOICES, FILE UPLOADS, AND PAUMENTS -->
-        <form>
+        <div class="row">
 
-            <!-- CHOOSING PACKAGE OPTIONS -->
-            <div class="menuGroup active" id="menu1">
-                <h4>Choose The Packages You Want To Purchase Below</h4>
-                <!-- THIS IS FOR THE WEB DEVELOPMENT SERVICES -->
-                <div class="labelAndInput">
-                    <label>Web Development Packages</label>
-                    <select id="webDevPackage">
-                        <option value="0">CHOOSE OPTION BELOW</option>
-                        <option value="799">BRONZE PACKAGE: R799</option>
-                        <option value="999">SILVER PACKAGE: R999</option>
-                        <option value="1499">GOLD PACKAGE: R1499</option>
-                        <option value="1799">PREMIUM PACKAGE: R1799</option>
-                        <option value="1999">ECOMMERCE PACKAGE: R1999</option>
-                    </select>
-                </div>
+            <!-- BRONZE,SILVER,GOLD PACKAGES -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan bronze">
+                <h3>Website: <span class="smallToFit">BRONZE/SILVER/GOLD</span></h3>
+                <small>from</small>
+                <span class="price">R799</span>
 
-                <!-- THIS IS FOR THE BUSINESS REGISTRATION MENU -->
-                <div class="labelAndInput">
-                    <label>Business Registration Packages</label>
-                    <select id="businessRegPackage">
-                        <option value="0">CHOOSE OPTION BELOW</option>
-                        <option value="299">BASIC PACKAGE: R299</option>
-                        <option value="599">STANDARD PACKAGE: R599</option>
-                        <option value="1799">PREMIUM PACKAGE: R1799</option>
-                    </select>
-                </div>
-
-                <!-- THIS IS FOR THE BUSINESS REGISTRATION MENU -->
-                <div class="labelAndInput">
-                    <label>Hosting Packages</label>
-                    <select id="hostingPackage">
-                        <option value="0">CHOOSE OPTION BELOW</option>
-                        <option value="49">HOSTING 1 PACKAGE: R49 per month</option>
-                        <option value="499">HOSTING 1 PACKAGE: R499 per annum</option>
-                        <option value="79">HOSTING 2 PACKAGE: R79 per month</option>
-                        <option value="799">HOSTING 2 PACKAGE: R799 per annum</option>
-                    </select>
-                </div>
-
-                <!-- THIS IS FOR THE BUSINESS REGISTRATION MENU -->
-                <div class="labelAndInput">
-                    <label>Domain Packages</label>
-                    <select id="domainPackage">
-                        <option value="0">CHOOSE OPTION BELOW</option>
-                        <option value="150">DOMAIN: R150 per annum</option>
-                        <option value="250">SSL CERTIFICATE: R250</option>
-                        <option value="450">DOMAIN AND SSL CERTIFICATE:R250 once off + R150 per annum</option>
-                    </select>
-                </div>
-
-                <!-- ANY SPECIAL REQUESTS -->
-                <div class="labelAndInput">
-                    <label>Any Special Requests</label>
-                    <textarea></textarea>
-                </div>
-            </div>
-
-            <!-- ADDING PAYMENT DETAILS -->
-            <div class="container menuGroup" id="menu2">
-                <div class="row">
-                    <!-- LEFT SECTION WHERE YOU WILL ENTER PAYMENT DETAILS -->
-                    <div class="col-md-8 tabsParent">
-
-                        <!-- THESE ARE THE TAB HEADINGS TO CLICK -->
-                        <div class="tabs">
-                            <h3 class="active">Credit Card</h3>
-                            <h3>Paypal</h3>
-                            <h3>Other Option</h3>
-                        </div>
-
-                        <!-- THIS IS THE TAB CONTENT FOR EACH CLICK -->
-                        <div class="tab-content">
-                            <!-- CREDIT CARD SECTION -->
-                            <div class="tabChild active">
-                                <div class="labelAndInput">
-                                    <label>Card Owner</label>
-                                    <input type="text" placeholder="Card Holder Name">
-                                </div>
-                                <div class="labelAndInput">
-                                    <label>Card Number</label>
-                                    <input type="number" placeholder="Valid Card Number">
-                                </div>
-
-                                <!-- SIDE-BY-SIDE VIEW -->
-                                <div class="expiryAndCVV">
-                                    <div class="labelAndInput">
-                                        <label>Expiration Date</label>
-                                        <div class="combinedDates">
-                                            <input type="number" placeholder="MM" min="1" max="12">
-                                            <input type="number" placeholder="YY" min="23">
-                                        </div>
-                                    </div>
-                                    <div class="labelAndInput cvv">
-                                        <label>CVV <span class="aboutCVV">?</span></label>
-                                        <input type="number">
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- PAYPAL SECTION -->
-                            <div class="tabChild">
-                                <h4>Paypal</h4>
-                                <p>
-                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deleniti,
-                                    fugiat ab? Accusamus sed a iusto?
-                                </p>
-                            </div>
-
-                            <!-- OTHER METHOD SECTION -->
-                            <div class="tabChild">
-                                <h4>Other Payment Method</h4>
-                                <p>
-                                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat
-                                    autem accusantium voluptate debitis ipsa animi aliquid dolore?
-                                </p>
-                            </div>
-                        </div>
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-523481108"
+                    itemtype="http://schema.org/Product" data-single-product-id="523481108">
+                    <div class="ecsp-title" itemprop="name" style="display:none;" content="Website: BRONZE/SILVER/GOLD">
                     </div>
-
-                    <!-- RIGHT ORANGE SECTION DISPLAYING THE TOTAL-->
-                    <div class="col-md-4 totalDisplayOnRight">
-                        You have to pay
-                        <span class="bigNumber">R <span class="totalValue">0</span>.00</span>
-                        <ul>
-                            <li>Web Development Service : R999</li>
-                            <li>Domain Registration : R150</li>
-                            <li>Hosting Services : R499</li>
-                        </ul>
-                        <div class="guaranteedSupport">
-                            100% Guaranteed support for as long as you need
-                        </div>
-                        <button id="paymentButton">Pay Now</button>
-                    </div>
+                    <div customprop="addtobag"></div>
                 </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
             </div>
 
-            <div class="buttonGroup">
-                <div class="previousButton">Previous</div>
-                <div class="nextButton">Next</div>
-            </div>
-        </form>
+            <!-- PREMIUM PACKAGE -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan premium">
+                <h3>Website: <span class="smallToFit">PREMIUM</span></h3>
+                <span class="price">R1799</span>
 
-        <!-- THIS WILL SHOW THE TOTAL COST AT THE TOP RIGHT CORNER-->
-        <div class="totalDisplay">
-            <div class="totalInfo">
-                <small>total:</small>
-                <span class="numberWithR">R<span class="totalValue">0</span>.00</span>
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-523485365"
+                    itemtype="http://schema.org/Product" data-single-product-id="523485365">
+                    <div class="ecsp-title" itemprop="name" style="display:none;"
+                        content="Website Development Service: PREMIUM"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- eCOMMERCE PACKAGES -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan ecommerce">
+                <h3>Website: eCOMMERCE</h3>
+                <span class="price">R1999</span>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-523493753"
+                    itemtype="http://schema.org/Product" data-single-product-id="523493753">
+                    <div class="ecsp-title" itemprop="name" style="display:none;" content="Website: eCOMMERCE"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- BUSINESS REGISTRATION PACKAGES -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan businessRegistration">
+                <h3>Business Registration</h3>
+                <small>from</small>
+                <span class="price">R999</span>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-523618156"
+                    itemtype="http://schema.org/Product" data-single-product-id="523618156">
+                    <div class="ecsp-title" itemprop="name" style="display:none;"
+                        content="Business Registration And Document Management Service: BASIC/STANDARD/PREMIUM"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- HOSTING PACKAGES -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan hosting">
+                <h3>Web Hosting</h3>
+                <small>from</small>
+                <span class="price">R49 p.m / R499 p.a</span>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-524305367"
+                    itemtype="http://schema.org/Product" data-single-product-id="524305367">
+                    <div class="ecsp-title" itemprop="name" style="display:none;" content="Web Hosting"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- domainRegistration -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan domainRegistration">
+                <h3>Web Domain Registration</h3>
+                <small>from</small>
+                <span class="price">R200 p.a</span>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-524311847"
+                    itemtype="http://schema.org/Product" data-single-product-id="524311847">
+                    <div class="ecsp-title" itemprop="name" style="display:none;" content="Domain Registration"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- sslCertificate -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan sslCertificate">
+                <h3>SSL Certificate</h3>
+                <small>from</small>
+                <span class="price">R1999</span>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <div class="ecsp ecsp-SingleProduct-v2 ecsp-Product ec-Product-524317329"
+                    itemtype="http://schema.org/Product" data-single-product-id="524317329">
+                    <div class="ecsp-title" itemprop="name" style="display:none;" content="SSL Certificate"></div>
+                    <div customprop="addtobag"></div>
+                </div>
+                <script data-cfasync="false" type="text/javascript"
+                    src="https://app.ecwid.com/script.js?83697654&data_platform=singleproduct_v2" charset="utf-8">
+                </script>
+                <script type="text/javascript">
+                    xProduct()
+                </script>
+
+            </div>
+
+            <!-- CUSTOM -->
+            <div class="col-sm-12 col-md-5 col-lg-3 plan custom">
+                <h3>Custom</h3>
+                <ul class="features">
+                    <li>Custom web applications or software applications.</li>
+                </ul>
+
+                <!-- PAYMENT BUTTON FROM ECWID -->
+                <a href="contactUs.html">
+                    <button class="signup">
+                        Contact Us
+                    </button>
+                </a>
+
             </div>
         </div>
 
     </section>
+
+    <!-- FOOTER -->
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
 
     <!--JAVASCRIPT CODE BELOW-->
 
