@@ -95,3 +95,17 @@ function loadBackground() {
         </div>
     `;
 }
+
+// THE NOTIFICATION CIRCLES
+var messageAlerts = document.querySelectorAll(".messageAlert");
+
+messageAlerts.forEach(messageAlert => {
+    if (messageAlert.innerHTML == 0) {
+        messageAlert.classList.remove("active");
+    } else if (messageAlert.innerHTML > 0) {
+        messageAlert.classList.add("active");
+    } else {
+        messageAlert.classList.add("active");
+        messageAlert.innerHTML = "E";
+    }
+})

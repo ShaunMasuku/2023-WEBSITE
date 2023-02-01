@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Support</title>
+    <link rel="icon" href="assets/LOGO.png">
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/viewSupportTicket.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+    <h1 class="mainHeading" id="currentTicketNumber">#1</h1>
+    <h3 id="ticketStatus">open</h3>
+
+    <!-- THIS IS WHERE THE USER WILL ENTER THEIR REPLY -->
+    <div class="container replyContainer">
+
+        <!-- ROW THAT HAS TO BE CLICKED FOR EXPANSION -->
+        <div class="row replyOpener" id="replyOpener">
+            <div class="col-12">
+                <h2>Reply</h2>
+            </div>
+        </div>
+
+        <!-- ROW THAT WILL EXPAND ON CLICK -->
+        <div class="row replyRow">
+            <!-- ENTER MESSAGE -->
+            <div class="col-12 labelAndInput">
+                <label for="ticketMessage">Message</label>
+                <textarea id="ticketMessage"></textarea>
+            </div>
+
+            <!-- ENTER TICKET ATTACHMENT -->
+            <div class="col-12 attachmentGroup">
+                <input type="file" id="ticketAttachment1">
+                <div class="addMoreButton">Add More</div>
+            </div>
+
+            <div class="col-12 labelAndInput attachmentsSection">
+
+            </div>
+
+            <!-- BUTTONS AT THE BOTTOM -->
+            <div class="buttonGroup">
+                <div class="infoButton" id="submitButton" type="submit">Submit</div>
+                <button class="infoButton" type="button" id="cancelButton"
+                    onClick="window.location.reload();">Cancel</button>
+            </div>
+
+        </div>
+
+        <!-- REPLY BUTTON AT THE CORNER -->
+        <a href="#replyOpener" class="replyCornerButton" onclick="toggleReply()">
+            Reply
+        </a>
+
+    </div>
+
+    <!-- EACH CONTAINER BELOW IS A MESSAGE FROM EITHER THE RECIPIENT OR THE SENDER -->
+    <!-- EACH CONTAINER BELOW IS A MESSAGE FROM EITHER THE RECIPIENT OR THE SENDER -->
+
+    <!-- MESSAGE (OPERATOR)-->
+    <div class="container message">
+
+        <!-- FIRST ROW IS DETAILS ABOUT MESSAGE -->
+        <div class="row messageDetails">
+            <!-- ICON ON THE LEFT -->
+            <div class="col-3 userContainer">
+                <div class="userIcon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <!-- INFO ABOUT THE SENDER -->
+                <div class="userName">
+                    <div class="name">Shaun Masuku</div>
+                    <div class="tag" id="tag">operator</div>
+                </div>
+            </div>
+            <!-- DATE AND TIME OF MESSAGE -->
+            <div class="col-9 dateAndTime">24/10/2022 (13:52)</div>
+        </div>
+
+        <!-- SECOND ROW IS THE ACTUAL MESSAGE -->
+        <div class="row">
+            <div class="col-12 actualMessage">
+                Good Day
+                <br><br>
+                the services have been moved to the other profile.
+                <br><br>
+                regards
+                <br>
+                Shaun M.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MESSAGE (USER)-->
+    <div class="container message">
+
+        <!-- FIRST ROW IS DETAILS ABOUT MESSAGE -->
+        <div class="row messageDetails">
+            <!-- ICON ON THE LEFT -->
+            <div class="col-3 userContainer">
+                <div class="userIcon">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <!-- INFO ABOUT THE SENDER -->
+                <div class="userName">
+                    <div class="name" id="userName">Anelisa Mdingi</div>
+                    <div class="tag" id="tag">user</div>
+                </div>
+            </div>
+            <!-- DATE AND TIME OF MESSAGE -->
+            <div class="col-9 dateAndTime" id="dateAndTime">24/10/2022 (09:52)</div>
+        </div>
+
+        <!-- SECOND ROW IS THE ACTUAL MESSAGE -->
+        <div class="row">
+            <div class="col-12 actualMessage" id="userMessage">
+                Good Day
+                <br><br>
+                I would like to move my services to a new profile
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <!-- FOOTER -->
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/clientTickets.js"></script>
+    <script src="js/viewSupportTicket.js"></script>
+
+</body>
+
+</html>

@@ -4,25 +4,24 @@ var filterButton = document.querySelector(".filterButton");
 var changingText = document.querySelector(".filterButton .changingText");
 var filterOptions = document.querySelector(".filterOptions");
 var options = document.querySelectorAll(".filterOptions .option");
-var anything =
 
-    filterButton.addEventListener("click", () => {
-        // SHOWING THE OPTIONS AND HIDING THE OPTIONS
-        if (filterOptions.classList.contains("active")) {
+filterButton.addEventListener("click", () => {
+    // SHOWING THE OPTIONS AND HIDING THE OPTIONS
+    if (filterOptions.classList.contains("active")) {
+        filterOptions.classList.remove("active");
+    } else {
+        filterOptions.classList.add("active");
+    }
+
+    // CHANGING THE BUTTON TO THE SELECTED OPTION
+    options.forEach(option => {
+        option.addEventListener("click", () => {
+            changingText.innerHTML = option.innerHTML;
             filterOptions.classList.remove("active");
-        } else {
-            filterOptions.classList.add("active");
-        }
-
-        // CHANGING THE BUTTON TO THE SELECTED OPTION
-        options.forEach(option => {
-            option.addEventListener("click", () => {
-                changingText.innerHTML = option.innerHTML;
-                filterOptions.classList.remove("active");
-            })
         })
-
     })
+
+})
 
 // THE SORTING ROW
 // THE SORTING ROW

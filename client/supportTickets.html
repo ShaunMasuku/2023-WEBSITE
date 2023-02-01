@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Support</title>
+    <link rel="icon" href="assets/LOGO.png">
+
+    <!--FONTS FROM FONTAWESOME.COM-->
+    <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
+
+    <!--CSS LINKS-->
+    <link rel="stylesheet" href="css/dashboardWave.css">
+    <link rel="stylesheet" href="css/sideNav.css">
+    <link rel="stylesheet" href="css/supportTickets.css">
+    <!--BOOTSTRAP CSS-->
+    <link rel="stylesheet" href="css/bootstrap-5.2.0-beta1-dist/css/bootstrap.css">
+
+</head>
+
+<body>
+    <!--Waves in the background-->
+    <div class="wavesContainer">
+        <!-- BACKGROUND WILL BE DYNAMICALLY LOADED USING JAVASCRIPT -->
+    </div>
+
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+    <!--EVERYTHING BELOW SHOULD BE ABOVE THE WAVES BACKGROUND-->
+
+    <!--BUTTON AT THE CORNER-->
+    <div class="cornerButton">
+        <div class="staticButton">
+            <div class="clientName">Portal Menu</div>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </div>
+
+    <!--SIDE NAVBAR THAT POPS WHEN YOU PRESS THE BUTTON-->
+    <nav class="portalSideNav">
+        <!-- SIDE NAVIGATION WILL SHOW HERE WITH JAVASCRIPT-->
+    </nav>
+
+
+    <!-- MY TICKETS SECTION -->
+    <section class="myTicketsSection">
+        <h1 class="mainHeading">Tickets</h1>
+        <h5 class="secondaryHeading">Your query and complaint history with us</h5>
+
+        <!-- Main Container -->
+        <div class="container mainContainer">
+
+            <!-- FILTER ROW -->
+            <div class="filterRow">
+                <div class="text">View</div>
+                <div class="filterButton">
+                    <div class="changingText">All Tickets</div>
+                    <i class="fa-solid fa-caret-down"></i>
+                </div>
+                <div class="filterOptions">
+                    <div class="option" id="all">All Tickets</div>
+                    <div class="option" id="open">Open</div>
+                    <div class="option" id="closed">Closed</div>
+                </div>
+
+                <!-- BLUE BUTTON TO CREATE A NEW TICKET -->
+                <a href="newTicket.html" class="newTicketButton">New Ticket</a>
+
+            </div>
+
+            <!-- SORTING ROW -->
+            <div class="row sortingRow">
+                <!-- TICKET NUMBER -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Ticket Number</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- TICKET SUBJECT -->
+                <div class="col-6 sortingCategory">
+                    <div class="label">Subject</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- DUE DATE -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Last Updated</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+                <!-- STATUS -->
+                <div class="col-2 sortingCategory">
+                    <div class="label">Status</div>
+                    <div class="dynamicIcon">
+                        <!-- WILL BE LOADED WITH JAVASCRIPT -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- TICKETS ROW -->
+            <div class="row ticketsRow">
+                <!-- EACH ROW INSIDE THIS CONTAINER IS AN TICKET -->
+                <div class="container-fluid ticketsContainer">
+
+                    <!-- TICKET (TO BE ADDED WITH PHP)-->
+                    <a href="viewSupportTicket.html" class="row ticket">
+                        <!-- TICKET NUMBER -->
+                        <div class="col-2 detail" id="ticketNumber">
+                            1
+                        </div>
+                        <!-- TICKET SUBJECT -->
+                        <div class="col-6 detail" id="ticketSubject">
+                            Problem With Hosting
+                        </div>
+                        <!-- TICKET DATE -->
+                        <div class="col-2 detail" id="ticketDate">
+                            30/05/2022
+                        </div>
+                        <!-- TICKET STATUS -->
+                        <div class="col-2 detail" id="status">Closed</div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- SHOW TOTAL TICKETS -->
+            <div class="row totalTicketsRow">
+                <div class="statement">
+                    You Have <span id="totalOpenTickets">3</span> Open Tickets
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="portalFooter">
+        Copyright © 2023 LTI Tech Group (Pty) Ltd. All Rights Reserved.
+    </footer>
+
+    <!--JAVASCRIPT CODE BELOW-->
+
+    <!--for the side nav movement-->
+    <script src="js/sideNav.js"></script>
+    <script src="js/supportTickets.js"></script>
+
+</body>
+
+</html>

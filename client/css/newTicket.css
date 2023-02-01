@@ -1,0 +1,178 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.mainHeading {
+    text-align: center;
+    margin: 30px auto;
+    color: white;
+}
+
+.secondaryHeading {
+    text-align: center;
+    color: white;
+    margin-bottom: 60px;
+}
+
+/* THE CONTENT */
+.mainContainer {
+    background-color: #295a82;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 6px 0px black;
+    color: white;
+}
+
+.labelAndInput {
+    margin-bottom: 30px;
+}
+
+.labelAndInput>* {
+    width: 100%;
+}
+
+.labelAndInput label {
+    margin-bottom: 10px;
+}
+
+.labelAndInput input {
+    height: 40px;
+    border: 2px solid #4683b4;
+    padding: 2px 15px;
+    background-color: #ffffffc4;
+}
+
+.labelAndInput textarea {
+    min-height: 200px;
+    border: 2px solid #4683b4;
+    padding: 5px 15px;
+    background-color: #ffffffc4;
+}
+
+.labelAndInput textarea:focus,
+.labelAndInput input:focus {
+    outline: none;
+    border: 2px solid #e97020;
+    background-color: #ffffffe2;
+}
+
+.attachmentGroup {
+    width: 100%;
+    display: flex;
+}
+
+.attachmentGroup input {
+    width: 75%;
+    height: 40px;
+    border: 2px solid #4683b4;
+    padding: 2px 15px;
+    background-color: #ffffffc4;
+}
+
+.attachmentGroup .addMoreButton {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #042a48;
+    color: white;
+}
+
+.attachmentGroup .addMoreButton:hover {
+    background-color: #021b2e;
+    cursor: pointer;
+    transform: scale(1.01);
+}
+
+
+/* BUTTONS AT THE BOTTOM */
+
+.buttonGroup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 40px auto;
+    border-top: 2px solid #06305b69;
+    width: 90%;
+    padding-top: 20px;
+}
+
+.buttonGroup .infoButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 50px;
+    border-radius: 5px;
+    box-shadow: 0px 1px 5px 1px #0000007a;
+}
+
+.buttonGroup .infoButton:hover {
+    transform: scale(1.01);
+}
+
+.infoButton#submitButton {
+    background-color: #0e2d4d;
+    color: white;
+}
+
+.infoButton#submitButton:hover {
+    background-color: #020d18;
+}
+
+.infoButton#cancelButton:hover {
+    background-color: #c8c8c8;
+}
+
+/* SUBMISSION POPUP */
+.submissionPopup {
+    display: none;
+}
+
+.submissionPopup.active {
+    background-color: white;
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translateX(-50%);
+    max-width: 500px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10000px 2220px #000000a9;
+}
+
+.finishButton {
+    background-color: #e97020;
+    padding: 10px 40px;
+}
+
+.finishButton:hover {
+    transform: scale(1.02);
+    background-color: #b1500f;
+}
+
+/* FOOTER */
+.portalFooter {
+    width: 100%;
+    height: 90px;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    box-shadow: -1px 1px 5px 1px grey;
+}

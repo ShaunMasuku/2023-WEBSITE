@@ -1,0 +1,275 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+html {
+    scroll-padding-top: 100px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.mainHeading {
+    text-align: center;
+    margin: 40px auto;
+    color: white;
+}
+
+#ticketStatus {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    border: 2px dashed white;
+    display: block;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+#ticketStatus.open {
+    border-color: #88cf1c;
+    color: #88cf1c;
+    background-color: #87cf1c37;
+}
+
+#ticketStatus.closed {
+    border-color: #d30000;
+    color: #d30000;
+    background-color: #d3000022;
+}
+
+/* REPLY SECTION */
+.replyContainer {
+    background-color: #295a82;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 6px 0px black;
+    color: white;
+}
+
+.replyRow {
+    display: none !important;
+}
+
+.replyRow.active {
+    display: block !important;
+}
+
+.labelAndInput {
+    margin-bottom: 30px;
+}
+
+.labelAndInput>* {
+    width: 100%;
+}
+
+.labelAndInput label {
+    margin-bottom: 10px;
+}
+
+.labelAndInput input {
+    height: 40px;
+    border: 2px solid #4683b4;
+    padding: 2px 15px;
+    background-color: #ffffffc4;
+}
+
+.labelAndInput textarea {
+    min-height: 200px;
+    border: 2px solid #4683b4;
+    padding: 5px 15px;
+    background-color: #ffffffc4;
+}
+
+.labelAndInput textarea:focus,
+.labelAndInput input:focus {
+    outline: none;
+    border: 2px solid #e97020;
+    background-color: #ffffffe2;
+}
+
+.attachmentGroup {
+    width: 100%;
+    display: flex;
+}
+
+.attachmentGroup input {
+    width: 75%;
+    height: 40px;
+    border: 2px solid #4683b4;
+    padding: 2px 15px;
+    background-color: #ffffffc4;
+}
+
+.attachmentGroup .addMoreButton {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #042a48;
+    color: white;
+}
+
+.attachmentGroup .addMoreButton:hover {
+    background-color: #021b2e;
+    cursor: pointer;
+    transform: scale(1.01);
+}
+
+/* REPLY BUTTON AT THE CORNER */
+.replyCornerButton {
+    position: fixed;
+    bottom: 15%;
+    right: 10%;
+    z-index: 2;
+    background-color: #042a48;
+    color: white;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px 0px #021b2e;
+    width: 300px;
+    height: 70px;
+}
+
+@media(max-width:767px) {
+    .replyCornerButton {
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+    }
+}
+
+/* BUTTONS AT THE BOTTOM */
+
+.buttonGroup {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    width: 90%;
+}
+
+.buttonGroup .infoButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 50px;
+    border-radius: 3px;
+    box-shadow: 0px 0px 5px 0px #0000007a;
+}
+
+.buttonGroup .infoButton:hover {
+    transform: scale(1.01);
+}
+
+.infoButton#submitButton {
+    background-color: #0e2d4d;
+    color: white;
+}
+
+.infoButton#submitButton:hover {
+    background-color: #020d18;
+}
+
+.infoButton#cancelButton:hover {
+    background-color: #c8c8c8;
+}
+
+
+/* MESSAGES */
+.message {
+    margin: 20px auto;
+    box-shadow: 0px 0px 8px 0px black;
+    border-radius: 10px;
+    padding: 0;
+}
+
+.message.user {
+    background-color: #e9f5fc;
+    border: 1px solid #4683b4;
+}
+
+.message.operator {
+    background-color: #ffecdf;
+    border: 1px solid #e97020;
+}
+
+.messageDetails {
+    padding: 10px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.messageDetails.user {
+    background-color: #c7d5dd;
+    border: 1px solid #5eaef0;
+}
+
+.messageDetails.operator {
+    background-color: #fdb27f;
+    border: 1px solid #e97020;
+}
+
+.userContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.userIcon {
+    font-size: 25px;
+    border: 1px dashed white;
+    padding: 15px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.userContainer .tag {
+    color: white;
+    border-radius: 5px;
+    font-size: 13px;
+    width: 75px;
+    text-align: center;
+}
+
+.tag.operator {
+    background-color: #e97020;
+}
+
+.tag.user {
+    background-color: #08519a;
+}
+
+.dateAndTime {
+    display: flex;
+    align-items: flex-end;
+    justify-content: right;
+}
+
+.actualMessage {
+    padding: 20px;
+}
+
+/* FOOTER */
+.portalFooter {
+    width: 100%;
+    height: 90px;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+    box-shadow: -1px 1px 5px 1px grey;
+}

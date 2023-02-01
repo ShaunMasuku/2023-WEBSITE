@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAASTEC Admin</title>
+    <title>Client Details</title>
+    <link rel="icon" href="assets/LOGO.png">
 
     <!--FONTS FROM FONTAWESOME.COM-->
     <script src="https://kit.fontawesome.com/ba434a5ea5.js" crossorigin="anonymous"></script>
@@ -43,7 +44,7 @@
     </nav>
 
     <!--MAIN PAGE CONTENT EXCLUDING SIDE NAVIGATION BAR-->
-    <secion class="wholeThing">
+    <section class="wholeThing">
         <div class="container-fluid">
             <div class="row">
 
@@ -60,22 +61,60 @@
                                 <h3>General Details</h3>
                                 <div class="detail">Business: Umnotho Waste</div>
                                 <div class="detail">Name: Anelisa Mdingi</div>
-                                <!-- SEPARATE PACKAGES BY COMMA -->
                                 <div class="detail">Amount Due: R50</div>
                                 <div class="detail">Next Payment Date: 31 January 2022</div>
                                 <div class="detail">Email Address: shaunmasuku1@gmail.com</div>
                                 <div class="detail">Contact Number: 0815809701</div>
 
+                                <!-- SHOW ONLY THE ACTIVE EMAIL SUBSCRIPTIONS -->
+                                <div class="row subscriptions">
+                                    <div class="col-4">Overall Subscribe</div>
+                                    <div class="col-4">General Emails</div>
+                                    <div class="col-4">Invoice Emails</div>
+                                    <div class="col-4">Magazine</div>
+                                    <div class="col-4">Tech Blogs</div>
+                                    <div class="col-4">News And Updates</div>
+                                </div>
+
                                 <div class="buttonGroup">
-                                    <div class="customButton">EMAIL Client</div>
+                                    <a class="customButton" href="clientTickets.html">
+                                        MESSAGE Client
+                                        <!-- TOTAL NUMBER OF OPEN TICKETS FROM THIS PARTICULAR CLIENT -->
+                                        <div class="messageAlert" id="totalOpenTickets">
+                                            2
+                                        </div>
+                                    </a>
                                     <div class="customButton">DELETE Client</div>
                                 </div>
+                            </div>
+
+                            <!-- MORE CLIENT INFORMATION -->
+                            <div class="col-12 clientDetails">
+                                <h3>More Information</h3>
+                                <div class="detail">Address: 18188 Cnr Ablaze & Abiity Str, Braamfisherville</div>
+                                <div class="detail">Business Profile:
+                                    <span class="download" id="businessProfile">Download</span>
+                                </div>
+                                <div class="detail">Other Business Documents:
+                                    <span class="download" id="businessDocs">Download</span>
+                                </div>
+                                <div class="detail">Other Business Information: Lorem ipsum dolor sit amet consectetur
+                                    adipisicing elit. Doloribus aliquam in sed neque soluta molestiae ut blanditiis
+                                    provident cupiditate ad, illo minus, fugit laborum magni nesciunt nisi adipisci
+                                    similique porro!
+                                    Vitae, quas. Aliquam labore voluptatum, nulla omnis nihil asperiores odio? Nisi
+                                    delectus vel aspernatur obcaecati maxime nostrum iste dolor voluptatem impedit!
+                                    Delectus enim ipsum voluptatum perferendis nesciunt earum voluptates recusandae.
+                                    Totam ea tempore sed similique mollitia vitae illum aliquam cum quod porro dolorum
+                                    pariatur quidem eveniet dolorem omnis neque, numquam praesentium ad maxime dicta eos
+                                    quae sequi. Aspernatur, distinctio esse!</div>
                             </div>
 
                             <!--Client Purchases Details-->
                             <div class="col-12 clientDetails">
                                 <h3>Purchases</h3>
 
+                                <!-- PURCHASE -->
                                 <div class="purchase">
                                     <div class="date">13 December 2022</div>
                                     <div class="time">13:45</div>
@@ -84,8 +123,13 @@
                                     <div class="package">SSL Certificate</div>
                                     <br>
                                     <div class="total">R<span class="amount">2500</span></div>
+                                    <!-- NEW PURCHASE FROM THIS PARTICULAR CLIENT -->
+                                    <div class="messageAlert" id="newPurchase">
+                                        1
+                                    </div>
                                 </div>
 
+                                <!-- PURCHASE -->
                                 <div class="purchase">
                                     <div class="date">13 December 2022</div>
                                     <div class="time">13:45</div>
@@ -103,7 +147,7 @@
 
             </div>
         </div>
-    </secion>
+    </section>
 
     <!--JAVASCRIPT CODE BELOW-->
 
