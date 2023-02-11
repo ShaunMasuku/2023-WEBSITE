@@ -21,7 +21,7 @@ function showFooter() {
             from scratch. LTI Tech Group is very well positioned to provide practical and flexible IT solutions to
             enable
             companies, individual users or larger corporate companies, to operate more efficiently. We provide
-            costeffective
+            cost-effective
             quality solutions to customers throughout South Africa. From websites, software, apps, to newly
             invented solutions, we do it all.</p>
         </div>

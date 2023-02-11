@@ -97,6 +97,7 @@ Navigation Bar (HERO)
     padding: 5px;
     color: white !important;
     border-radius: 2px;
+    white-space: nowrap;
 }
 
 .navbar ul li a.active,
@@ -114,7 +115,7 @@ Navigation Bar (HERO)
 }
 
 /* MOBILE */
-@media(max-width:1000px) {
+@media(max-width:1100px) {
     .navbar ul {
         width: 60%;
         margin-right: 10px;
