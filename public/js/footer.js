@@ -35,6 +35,8 @@ function showFooter() {
             <li><a href="businessRegistration.html">Business Registration Services</a></li>
             <li><a href="contactUs.html">Contact Us</a></li>
             <li><a href="magazine.html">Young & Capable Magazine</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="disclaimer.html">Disclaimer/T&Cs</a></li>
           </ul>
         </div>
 
@@ -47,6 +49,7 @@ function showFooter() {
             <li><a href="news.html">News and Events</a></li>
             <li><a href="disclaimer.html">Disclaimer</a></li>
             <li><a href="blogs.html">Tech Blogs</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
           </ul>
         </div>
       </div>

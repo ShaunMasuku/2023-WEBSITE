@@ -106,7 +106,7 @@ Navigation Bar (HERO)
 .navbar ul li.active,
 .navbar ul li:active,
 .navbar ul li:hover {
-    color: #00397e;
+    color: #006bee;
     font-weight: 600;
 }
 
@@ -227,19 +227,20 @@ Navigation Bar (HERO)
     left: 5%;
     top: 50%;
     transform: translateY(-50%);
+    font-size: 30px;
 }
 
 /* MOBILE */
 
 @media(max-width:1000px) {
     .navbarLogoScroll h1 {
-        font-size: 40px;
+        font-size: 28px;
     }
 }
 
-@media(max-width:880px) {
+@media(max-width:900px) {
     .navbarLogoScroll h1 {
-        font-size: 30px;
+        font-size: 24px;
     }
 }
 
@@ -254,13 +255,21 @@ Navigation Bar (HERO)
     }
 }
 
-@media(max-width:380px) {
+@media (max-width: 460px) {
     .navbarLogoScroll h1 {
+        left: 5%;
+        top: 50%;
         font-size: 25px;
     }
 }
 
-@media(max-width:320px) {
+@media(max-width: 395px) {
+    .navbarLogoScroll h1 {
+        font-size: 22px;
+    }
+}
+
+@media(max-width:355px) {
     .navbarLogoScroll h1 {
         font-size: 18px;
     }

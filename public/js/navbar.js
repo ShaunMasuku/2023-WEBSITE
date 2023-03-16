@@ -6,7 +6,7 @@ function showNavBar(activePage) {
   navbar.innerHTML += `
     
     <div class="navbarLogoScroll">
-      <h1>LTI TECH GROUP</h1>
+      <h1>MEETING YOUR NEEDS</h1>
     </div>
 
     <!-- HAMBURGER FOR MOBILE -->
@@ -19,7 +19,6 @@ function showNavBar(activePage) {
     <!-- ***** Navbar Menu ***** -->
     <ul class="mainUL">
       <li><a href="index.html">Home</a></li>
-      <li class="clientPortal"><a href="../client/index.html" target="_blank">Client Portal</a></li>
       <li class="servicesNavOption"><a>Services</a></li>
 
     <!-- ***** Services sub menu that pops up ***** -->
@@ -38,6 +37,7 @@ function showNavBar(activePage) {
     </ul>
 
       <li><a href="contactUs.html">Contact Us</a></li>
+      <li class="clientPortal"><a href="../client/index.html" target="_blank">Client Portal</a></li>
     </ul>
     `;
 
